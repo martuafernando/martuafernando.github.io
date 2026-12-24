@@ -23,14 +23,14 @@ importers:
         specifier: ^0.8.2
         version: 0.8.2
       '@builder.io/qwik':
-        specifier: ^1.20.2
-        version: 1.20.2(vite@6.4.6(@types/node@20.14.11)(jiti@2.7.0)(lightningcss@1.33.0))
+        specifier: ^1.20.5
+        version: 1.20.5(vite@6.4.6(@types/node@20.14.11)(jiti@2.7.0)(lightningcss@1.33.0)(yaml@2.9.1))
       '@builder.io/qwik-city':
-        specifier: ^1.20.2
-        version: 1.20.2(@types/node@20.14.11)(jiti@2.7.0)(lightningcss@1.33.0)(rollup@4.71.1)(typescript@5.4.5)
+        specifier: ^1.20.5
+        version: 1.20.5(@types/node@20.14.11)(jiti@2.7.0)(lightningcss@1.33.0)(rollup@4.71.1)(typescript@5.4.5)
       '@tailwindcss/vite':
         specifier: ^4.3.5
-        version: 4.3.5(vite@6.4.6(@types/node@20.14.11)(jiti@2.7.0)(lightningcss@1.33.0))
+        version: 4.3.5(vite@6.4.6(@types/node@20.14.11)(jiti@2.7.0)(lightningcss@1.33.0)(yaml@2.9.1))
       '@types/eslint':
         specifier: 8.56.10
         version: 8.56.10
@@ -47,8 +47,8 @@ importers:
         specifier: 8.57.0
         version: 8.57.0
       eslint-plugin-qwik:
-        specifier: ^1.20.2
-        version: 1.20.2(eslint@8.57.0)(typescript@5.4.5)
+        specifier: ^1.20.5
+        version: 1.20.5(eslint@8.57.0)(typescript@5.4.5)
       prettier:
         specifier: 3.3.3
         version: 3.3.3
@@ -63,10 +63,10 @@ importers:
         version: 5.4.5
       vite:
         specifier: ^6.4.6
-        version: 6.4.6(@types/node@20.14.11)(jiti@2.7.0)(lightningcss@1.33.0)
+        version: 6.4.6(@types/node@20.14.11)(jiti@2.7.0)(lightningcss@1.33.0)(yaml@2.9.1)
       vite-tsconfig-paths:
         specifier: ^4.3.2
-        version: 4.3.2(typescript@5.4.5)(vite@6.4.6(@types/node@20.14.11)(jiti@2.7.0)(lightningcss@1.33.0))
+        version: 4.3.2(typescript@5.4.5)(vite@6.4.6(@types/node@20.14.11)(jiti@2.7.0)(lightningcss@1.33.0)(yaml@2.9.1))
 
 packages:
 
@@ -76,12 +76,12 @@ packages:
     deprecated: Use @qwik.dev/partytown instead
     hasBin: true
 
-  '@builder.io/qwik-city@1.20.2':
-    resolution: {integrity: sha512-wYeHLMRqdnxUlJwhQ/p4psad0GAdKtI5P7dFtpmCbzilxJE6nfRkAwKVzCRoYFF4CmeF+t4W5ODB/6d/tCtJzw==}
+  '@builder.io/qwik-city@1.20.5':
+    resolution: {integrity: sha512-JPRqVy7kiOXR9KJMs8PnxAk+mqt9VG02O7CiIOZPYXoZb0riDZtmHYSxPpnP/ZU7jk2AFQNB8qZHRZwUC0bhJg==}
     engines: {node: '>=16.8.0 <18.0.0 || >=18.11'}
 
-  '@builder.io/qwik@1.20.2':
-    resolution: {integrity: sha512-wAP6Wa/N0F6IlWirFm/SlrfukmsJaWa7ABIH0OACmZVC0llDySpy1TXZ1WYMAQG1HnKa9hT3H8l3hKckGmXQBA==}
+  '@builder.io/qwik@1.20.5':
+    resolution: {integrity: sha512-tCcxh282dmxRIv+7xNTWZefp/o/IGzSqUTfkjX9if+uqgUJ8078VX1qeVEVhJWfvZQIupZy/J2ryw11G+VpCSg==}
     engines: {node: '>=16.8.0 <18.0.0 || >=18.11'}
     hasBin: true
     peerDependencies:
@@ -714,9 +714,6 @@ packages:
   '@types/estree@1.0.7':
     resolution: {integrity: sha512-w28IoSUCJpidD/TGviZwwMJckNESJZXFu7NBZ5YJ4mEUnNraUn9Pm8HSZm/jDF1pDWYKspWE7oVphigUPRakIQ==}
 
-  '@types/estree@1.0.9':
-    resolution: {integrity: sha512-GhdPgy1el4/ImP05X05Uw4cw2/M93BCUmnEvWZNStlCzEKME4Fkk+YpoA5OiHNQmoS7Cafb8Xa3Pya8m1Qrzeg==}
-
   '@types/hast@3.0.4':
     resolution: {integrity: sha512-WPs+bbQw5aCj+x6laNGWLH3wviHtoCv/P3+otBhbOhJgG8qtpdAMlTCxLtsTWA7LH1Oh/bFCHsBn0TPS5m30EQ==}
 
@@ -1141,8 +1138,8 @@ packages:
     resolution: {integrity: sha512-TtpcNJ3XAzx3Gq8sWRzJaVajRs0uVxA2YAkdb1jm2YkPz4G6egUFAyA3n5vtEIZefPk5Wa4UXbKuS5fKkJWdgA==}
     engines: {node: '>=10'}
 
-  eslint-plugin-qwik@1.20.2:
-    resolution: {integrity: sha512-w12sQscn7eh31Tbq+z5hR22+aOxF/CTsPOuEs90xKgT+ZfyR0VWjxR+prsF3FkzEIwNhitOP8lOI0n4V4ZqfZA==}
+  eslint-plugin-qwik@1.20.5:
+    resolution: {integrity: sha512-tDaF4ooICll6o2WQbtwANlnNbLZaKmynhMEEu7ysZnbvtBVfnnyMqsWmZ8fN/vsfr47wwPUj4BhFktrSPsuTwA==}
     engines: {node: '>=16.8.0 <18.0.0 || >=18.11'}
     peerDependencies:
       eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
@@ -2314,6 +2311,11 @@ packages:
   wrappy@1.0.2:
     resolution: {integrity: sha512-l4Sp/DRseor9wL6EvV2+TuQn63dMkPjZ/sp9XkghTEbV9KlPS1xUsZ3u7/IQO4wxtcFB4bgpQPRcR3QCvezPcQ==}
 
+  yaml@2.9.1:
+    resolution: {integrity: sha512-3NxN8+78OdzbT7C/WjGsyfPAtJaN3FNDsWxv7Y7mcDsT/oOmgW8BpyQQFFBnvZE3j9Y2Sdz1ULFLezL7Eb2yFw==}
+    engines: {node: '>= 14.6'}
+    hasBin: true
+
   yocto-queue@0.1.0:
     resolution: {integrity: sha512-rVksvsnNCdJ/ohGc6xgPwyN8eheCxsiLM8mxuE/t/mOVqJewPuO1miLpTHQiRgTKCLexL4MeAFVagts7HmNZ2Q==}
     engines: {node: '>=10'}
@@ -2328,7 +2330,7 @@ snapshots:
 
   '@builder.io/partytown@0.8.2': {}
 
-  '@builder.io/qwik-city@1.20.2(@types/node@20.14.11)(jiti@2.7.0)(lightningcss@1.33.0)(rollup@4.71.1)(typescript@5.4.5)':
+  '@builder.io/qwik-city@1.20.5(@types/node@20.14.11)(jiti@2.7.0)(lightningcss@1.33.0)(rollup@4.71.1)(typescript@5.4.5)':
     dependencies:
       '@mdx-js/mdx': 3.1.1
       '@types/mdx': 2.0.13
@@ -2337,8 +2339,9 @@ snapshots:
       undici: 8.14.1
       valibot: 1.6.0(typescript@5.4.5)
       vfile: 6.0.3
-      vite: 6.4.6(@types/node@20.14.11)(jiti@2.7.0)(lightningcss@1.33.0)
+      vite: 6.4.6(@types/node@20.14.11)(jiti@2.7.0)(lightningcss@1.33.0)(yaml@2.9.1)
       vite-imagetools: 9.0.3(@types/node@20.14.11)(rollup@4.71.1)
+      yaml: 2.9.1
       zod: 3.25.48
     transitivePeerDependencies:
       - '@types/node'
@@ -2354,14 +2357,13 @@ snapshots:
       - terser
       - tsx
       - typescript
-      - yaml
 
-  '@builder.io/qwik@1.20.2(vite@6.4.6(@types/node@20.14.11)(jiti@2.7.0)(lightningcss@1.33.0))':
+  '@builder.io/qwik@1.20.5(vite@6.4.6(@types/node@20.14.11)(jiti@2.7.0)(lightningcss@1.33.0)(yaml@2.9.1))':
     dependencies:
       csstype: 3.1.3
       launch-editor: 2.14.2
       rollup: 4.71.1
-      vite: 6.4.6(@types/node@20.14.11)(jiti@2.7.0)(lightningcss@1.33.0)
+      vite: 6.4.6(@types/node@20.14.11)(jiti@2.7.0)(lightningcss@1.33.0)(yaml@2.9.1)
 
   '@emnapi/runtime@1.11.3':
     dependencies:
@@ -2620,7 +2622,7 @@ snapshots:
 
   '@mdx-js/mdx@3.1.1':
     dependencies:
-      '@types/estree': 1.0.9
+      '@types/estree': 1.0.11
       '@types/estree-jsx': 1.0.5
       '@types/hast': 3.0.4
       '@types/mdx': 2.0.13
@@ -2662,7 +2664,7 @@ snapshots:
 
   '@rollup/pluginutils@5.1.4(rollup@4.71.1)':
     dependencies:
-      '@types/estree': 1.0.9
+      '@types/estree': 1.0.11
       estree-walker: 2.0.2
       picomatch: 4.0.7
     optionalDependencies:
@@ -2807,12 +2809,12 @@ snapshots:
       '@tailwindcss/oxide-win32-arm64-msvc': 4.3.5
       '@tailwindcss/oxide-win32-x64-msvc': 4.3.5
 
-  '@tailwindcss/vite@4.3.5(vite@6.4.6(@types/node@20.14.11)(jiti@2.7.0)(lightningcss@1.33.0))':
+  '@tailwindcss/vite@4.3.5(vite@6.4.6(@types/node@20.14.11)(jiti@2.7.0)(lightningcss@1.33.0)(yaml@2.9.1))':
     dependencies:
       '@tailwindcss/node': 4.3.5
       '@tailwindcss/oxide': 4.3.5
       tailwindcss: 4.3.5
-      vite: 6.4.6(@types/node@20.14.11)(jiti@2.7.0)(lightningcss@1.33.0)
+      vite: 6.4.6(@types/node@20.14.11)(jiti@2.7.0)(lightningcss@1.33.0)(yaml@2.9.1)
 
   '@types/debug@4.1.12':
     dependencies:
@@ -2825,13 +2827,11 @@ snapshots:
 
   '@types/estree-jsx@1.0.5':
     dependencies:
-      '@types/estree': 1.0.9
+      '@types/estree': 1.0.11
 
   '@types/estree@1.0.11': {}
 
   '@types/estree@1.0.7': {}
-
-  '@types/estree@1.0.9': {}
 
   '@types/hast@3.0.4':
     dependencies:
@@ -3369,7 +3369,7 @@ snapshots:
 
   escape-string-regexp@4.0.0: {}
 
-  eslint-plugin-qwik@1.20.2(eslint@8.57.0)(typescript@5.4.5):
+  eslint-plugin-qwik@1.20.5(eslint@8.57.0)(typescript@5.4.5):
     dependencies:
       '@typescript-eslint/utils': 8.61.0(eslint@8.57.0)(typescript@5.4.5)
       eslint: 8.57.0
@@ -3448,7 +3448,7 @@ snapshots:
 
   estree-util-attach-comments@3.0.0:
     dependencies:
-      '@types/estree': 1.0.9
+      '@types/estree': 1.0.11
 
   estree-util-build-jsx@3.0.1:
     dependencies:
@@ -3461,7 +3461,7 @@ snapshots:
 
   estree-util-scope@1.0.0:
     dependencies:
-      '@types/estree': 1.0.9
+      '@types/estree': 1.0.11
       devlop: 1.1.0
 
   estree-util-to-js@2.0.0:
@@ -3479,7 +3479,7 @@ snapshots:
 
   estree-walker@3.0.3:
     dependencies:
-      '@types/estree': 1.0.9
+      '@types/estree': 1.0.11
 
   esutils@2.0.3: {}
 
@@ -3641,7 +3641,7 @@ snapshots:
 
   hast-util-to-estree@3.1.3:
     dependencies:
-      '@types/estree': 1.0.9
+      '@types/estree': 1.0.11
       '@types/estree-jsx': 1.0.5
       '@types/hast': 3.0.4
       comma-separated-tokens: 2.0.3
@@ -3662,7 +3662,7 @@ snapshots:
 
   hast-util-to-jsx-runtime@2.3.6:
     dependencies:
-      '@types/estree': 1.0.9
+      '@types/estree': 1.0.11
       '@types/hast': 3.0.4
       '@types/unist': 3.0.3
       comma-separated-tokens: 2.0.3
@@ -4054,7 +4054,7 @@ snapshots:
 
   micromark-extension-mdx-expression@3.0.1:
     dependencies:
-      '@types/estree': 1.0.9
+      '@types/estree': 1.0.11
       devlop: 1.1.0
       micromark-factory-mdx-expression: 2.0.3
       micromark-factory-space: 2.0.1
@@ -4065,7 +4065,7 @@ snapshots:
 
   micromark-extension-mdx-jsx@3.0.2:
     dependencies:
-      '@types/estree': 1.0.9
+      '@types/estree': 1.0.11
       devlop: 1.1.0
       estree-util-is-identifier-name: 3.0.0
       micromark-factory-mdx-expression: 2.0.3
@@ -4082,7 +4082,7 @@ snapshots:
 
   micromark-extension-mdxjs-esm@3.0.0:
     dependencies:
-      '@types/estree': 1.0.9
+      '@types/estree': 1.0.11
       devlop: 1.1.0
       micromark-core-commonmark: 2.0.3
       micromark-util-character: 2.1.1
@@ -4118,7 +4118,7 @@ snapshots:
 
   micromark-factory-mdx-expression@2.0.3:
     dependencies:
-      '@types/estree': 1.0.9
+      '@types/estree': 1.0.11
       devlop: 1.1.0
       micromark-factory-space: 2.0.1
       micromark-util-character: 2.1.1
@@ -4182,7 +4182,7 @@ snapshots:
 
   micromark-util-events-to-acorn@2.0.3:
     dependencies:
-      '@types/estree': 1.0.9
+      '@types/estree': 1.0.11
       '@types/unist': 3.0.3
       devlop: 1.1.0
       estree-util-visit: 2.0.0
@@ -4362,7 +4362,7 @@ snapshots:
 
   recma-build-jsx@1.0.0:
     dependencies:
-      '@types/estree': 1.0.9
+      '@types/estree': 1.0.11
       estree-util-build-jsx: 3.0.1
       vfile: 6.0.3
 
@@ -4378,14 +4378,14 @@ snapshots:
 
   recma-parse@1.0.0:
     dependencies:
-      '@types/estree': 1.0.9
+      '@types/estree': 1.0.11
       esast-util-from-js: 2.0.1
       unified: 11.0.5
       vfile: 6.0.3
 
   recma-stringify@1.0.0:
     dependencies:
-      '@types/estree': 1.0.9
+      '@types/estree': 1.0.11
       estree-util-to-js: 2.0.0
       unified: 11.0.5
       vfile: 6.0.3
@@ -4412,7 +4412,7 @@ snapshots:
 
   rehype-recma@1.0.0:
     dependencies:
-      '@types/estree': 1.0.9
+      '@types/estree': 1.0.11
       '@types/hast': 3.0.4
       hast-util-to-estree: 3.1.3
     transitivePeerDependencies:
@@ -4814,18 +4814,18 @@ snapshots:
       - '@types/node'
       - rollup
 
-  vite-tsconfig-paths@4.3.2(typescript@5.4.5)(vite@6.4.6(@types/node@20.14.11)(jiti@2.7.0)(lightningcss@1.33.0)):
+  vite-tsconfig-paths@4.3.2(typescript@5.4.5)(vite@6.4.6(@types/node@20.14.11)(jiti@2.7.0)(lightningcss@1.33.0)(yaml@2.9.1)):
     dependencies:
       debug: 4.4.1
       globrex: 0.1.2
       tsconfck: 3.1.5(typescript@5.4.5)
     optionalDependencies:
-      vite: 6.4.6(@types/node@20.14.11)(jiti@2.7.0)(lightningcss@1.33.0)
+      vite: 6.4.6(@types/node@20.14.11)(jiti@2.7.0)(lightningcss@1.33.0)(yaml@2.9.1)
     transitivePeerDependencies:
       - supports-color
       - typescript
 
-  vite@6.4.6(@types/node@20.14.11)(jiti@2.7.0)(lightningcss@1.33.0):
+  vite@6.4.6(@types/node@20.14.11)(jiti@2.7.0)(lightningcss@1.33.0)(yaml@2.9.1):
     dependencies:
       esbuild: 0.25.12
       fdir: 6.5.0(picomatch@4.0.7)
@@ -4838,6 +4838,7 @@ snapshots:
       fsevents: 2.3.3
       jiti: 2.7.0
       lightningcss: 1.33.0
+      yaml: 2.9.1
 
   which-boxed-primitive@1.1.1:
     dependencies:
@@ -4887,6 +4888,8 @@ snapshots:
   word-wrap@1.2.5: {}
 
   wrappy@1.0.2: {}
+
+  yaml@2.9.1: {}
 
   yocto-queue@0.1.0: {}
 
