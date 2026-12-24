@@ -1,4 +1,10 @@
 import type { AdjacentProjects, Project } from "~/domain/project";
+import { aioits } from "./aioits-fuel-subsidy";
+import { araWebsites } from "./ara-its";
+import { bonapasogit } from "./bonapasogit-mengajar";
+import { discussionForum } from "./discussion-forum";
+import { pocketByWondr } from "./pocket-by-wondr";
+import { speakSure } from "./speaksure";
 import { buncisPertaminaKontinental } from "./buncis-pertamina-kontinental";
 import { cariResto } from "./cari-resto";
 import { catatUang } from "./catat-uang";
@@ -8,6 +14,12 @@ export const projects: Project[] = [
 	catatUang,
 	buncisPertaminaKontinental,
 	cariResto,
+	pocketByWondr,
+	aioits,
+	speakSure,
+	araWebsites,
+	bonapasogit,
+	discussionForum,
 ];
 
 export function getProjects(): Project[] {
