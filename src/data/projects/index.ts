@@ -8,13 +8,17 @@ import { speakSure } from "./speaksure";
 import { buncisPertaminaKontinental } from "./buncis-pertamina-kontinental";
 import { cariResto } from "./cari-resto";
 import { catatUang } from "./catat-uang";
+import { contractReview } from "./contract-review-ai";
+import { kopiSeken } from "./kopi-seken";
 
 /** One file per project. Order here is the order shown on the site. */
 export const projects: Project[] = [
 	catatUang,
+	contractReview,
 	buncisPertaminaKontinental,
 	cariResto,
 	pocketByWondr,
+	kopiSeken,
 	aioits,
 	speakSure,
 	araWebsites,
