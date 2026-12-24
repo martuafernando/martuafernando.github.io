@@ -3,10 +3,21 @@ allowBuilds:
   esbuild: true
   sharp: true
 minimumReleaseAgeExclude:
-  - '@builder.io/qwik-city@1.20.2'
-  - '@builder.io/qwik@1.20.2'
-  - eslint-plugin-qwik@1.20.2
+  - '@builder.io/qwik-city@1.20.5'
+  - '@builder.io/qwik@1.20.5'
+  - eslint-plugin-qwik@1.20.5
 onlyBuiltDependencies:
   - '@tailwindcss/oxide'
   - esbuild
   - sharp
+# Security fixes that the parent packages do not allow yet.
+overrides:
+  'css-select@<7': ^7.0.0
+  'minimatch@>=10 <11': ^11.0.8
+  'sharp@<0.35.5': ^0.35.5
+  'minimatch@>=9 <10': ^11.0.8
+  'css-what@<8': ^8.1.0
+  'valibot@<1.4.2': ^1.4.2
+  'mdast-util-to-hast@>=13 <13.2.1': ^13.2.1
+  'ajv@<6.14.0': ^6.14.0
+  'semver@>=7 <7.8.6': ^7.8.6
