@@ -12,8 +12,8 @@ export const profile = {
 	name: "Martua Fernando Sibarani",
 	email: "martuafernando@proton.me",
 	location: "Indonesia",
-	/** Where the "Download CV" buttons lead: the LinkedIn profile is the CV. */
-	cvUrl: "https://www.linkedin.com/in/martuafernando",
+	/** The LinkedIn profile stands in for a CV. */
+	linkedinUrl: "https://www.linkedin.com/in/martuafernando",
 };
 
 export const navLinks: NavLink[] = [

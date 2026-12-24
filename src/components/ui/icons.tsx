@@ -30,12 +30,6 @@ export const ArrowLeft = component$<IconProps>((p) => (
 	</svg>
 ));
 
-export const DownloadIcon = component$<IconProps>((p) => (
-	<svg viewBox="0 0 24 24" class={p.class} {...stroke}>
-		<path d="M12 4v11M7 11l5 5 5-5M5 20h14" />
-	</svg>
-));
-
 export const CopyIcon = component$<IconProps>((p) => (
 	<svg viewBox="0 0 24 24" class={p.class} {...stroke}>
 		<rect x="9" y="9" width="11" height="11" rx="2" />

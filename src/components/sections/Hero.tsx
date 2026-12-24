@@ -1,5 +1,5 @@
 import { component$ } from "@builder.io/qwik";
-import { ArrowRight, ArrowUpRight, DownloadIcon } from "../ui/icons";
+import { ArrowRight, ArrowUpRight, LinkedInIcon } from "../ui/icons";
 import { timeline } from "~/data/experiences";
 import { hero, profile, trusted } from "~/data/site";
 import { t, ui, useLang } from "~/i18n";
@@ -31,14 +31,13 @@ export const Hero = component$(() => {
 							<ArrowRight />
 						</a>
 						<a
-							class="btn btn-ghost"
-							href={profile.cvUrl}
+							class="btn btn-ghost btn-icon"
+							href={profile.linkedinUrl}
 							target="_blank"
 							rel="noopener noreferrer"
+							aria-label={`LinkedIn ${t(ui.opensInNewTab, l)}`}
 						>
-							{t(ui.downloadCv, l)}
-							<DownloadIcon />
-							<span class="visually-hidden">{t(ui.opensInNewTab, l)}</span>
+							<LinkedInIcon />
 						</a>
 						<a class="tlink" href="#contact">
 							{t(ui.orGetInTouch, l)}

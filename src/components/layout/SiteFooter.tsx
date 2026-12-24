@@ -1,6 +1,6 @@
 import { component$, useSignal, useVisibleTask$ } from "@builder.io/qwik";
 import { CopyEmail } from "./CopyEmail";
-import { ArrowUpRight, DownloadIcon, socialIcons } from "../ui/icons";
+import { ArrowUpRight, socialIcons } from "../ui/icons";
 import { profile, socials } from "~/data/site";
 import { t, ui, useLang } from "~/i18n";
 
@@ -51,11 +51,6 @@ export const SiteFooter = component$(() => {
 								</a>
 							);
 						})}
-						<a href={profile.cvUrl} target="_blank" rel="noopener noreferrer">
-							<DownloadIcon />
-							{t(ui.downloadCv, l)}
-							<span class="visually-hidden">{t(ui.opensInNewTab, l)}</span>
-						</a>
 					</div>
 				</div>
 				<div class="footer-bottom">

@@ -38,7 +38,6 @@ export const ui = {
 	viewWork: { en: "View Work", id: "Lihat Proyek" },
 	workedWith: { en: "Experience at", id: "Pengalaman di" },
 	now: { en: "Now", id: "Sekarang" },
-	downloadCv: { en: "Download CV", id: "Unduh CV" },
 	orGetInTouch: { en: "Or get in touch", id: "Atau hubungi saya" },
 	// Work
 	selectedWork: { en: "Selected Work", id: "Proyek Pilihan" },

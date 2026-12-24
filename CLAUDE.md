@@ -37,7 +37,7 @@ File-based routing under `src/routes/`:
 
 All content is typed TypeScript, not MDX. Keep it as literal entries; components should never build or derive copy.
 
-- `src/data/site.ts` — profile (name, email, CV link), nav, socials, hero copy and stats, the "Experience at" logo strip (`trusted`), About copy, tech stack and focus rows
+- `src/data/site.ts` — profile (name, email, LinkedIn link), nav, socials, hero copy and stats, the "Experience at" logo strip (`trusted`), About copy, tech stack and focus rows
 - `src/data/experiences.ts` — experience timeline
 - `src/data/projects/` — **one file per project**; `index.ts` lists them (that order is the display order) and exposes `getProjects`, `getProjectBySlug`, `getAdjacentProjects`
 - `src/data/catat-uang-privacy.ts` — privacy-policy content
@@ -63,7 +63,7 @@ All content is typed TypeScript, not MDX. Keep it as literal entries; components
 
 ## Things the owner replaces
 
-- CV: there is no file. The "Download CV" buttons link to `profile.cvUrl` (LinkedIn).
+- CV: there is no file. The LinkedIn icon button in the hero links to `profile.linkedinUrl`.
 - Portrait: `public/images/about/martua.jpg` (referenced by `about.photo`).
 - Logos for the hero strip: it is all text. To use logos, give **every** entry in `trusted` a one-colour `logo` in `public/images/logos/`.
 - Share image and app icons: `public/images/og.png` (1200×630) and `public/icons/`.
