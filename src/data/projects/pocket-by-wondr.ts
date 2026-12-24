@@ -5,8 +5,8 @@ export const pocketByWondr: Project = {
 	title: "Pocket by wondr",
 	detailTitle: "Pocket by wondr",
 	eyebrow: {
-		en: "Team project · 2025",
-		id: "Proyek tim · 2025",
+		en: "ODP final project · 2025",
+		id: "Proyek akhir ODP · 2025",
 	},
 	year: "2025",
 	summary: {
@@ -61,8 +61,8 @@ export const pocketByWondr: Project = {
 		id: "Web Developer",
 	},
 	engagement: {
-		en: "Team project",
-		id: "Proyek tim",
+		en: "Team final exam project",
+		id: "Tugas akhir tim",
 	},
 	stack: ["Next.js", "TypeScript", "Material UI", "Zustand", "Jest"],
 	delivered: {
@@ -94,10 +94,10 @@ export const pocketByWondr: Project = {
 			},
 			paragraphs: {
 				en: [
-					"Pocket owners need to see how their business money moves. Our team built a mobile app, an API and this web dashboard.",
+					"This was our team's final exam project for the Officer Development Program (ODP). We built a mobile app, an API and this web dashboard so pocket owners can follow their business money.",
 				],
 				id: [
-					"Pemilik pocket perlu melihat arus uang usahanya. Tim kami membuat aplikasi mobile, API, dan dashboard web ini.",
+					"Ini proyek ujian akhir tim kami di Officer Development Program (ODP). Kami membuat aplikasi mobile, API, dan dashboard web ini agar pemilik pocket bisa memantau uang usahanya.",
 				],
 			},
 		},
@@ -114,14 +114,10 @@ export const pocketByWondr: Project = {
 				en: [
 					"Balance, income, spending and scheduled transfers per pocket.",
 					"Monthly and yearly charts, plus a break-even view for business pockets.",
-					"Login with phone number, password and OTP.",
-					"In-app notifications.",
 				],
 				id: [
 					"Saldo, pemasukan, pengeluaran, dan transfer terjadwal per pocket.",
 					"Grafik bulanan dan tahunan, plus perhitungan balik modal untuk pocket bisnis.",
-					"Login dengan nomor HP, password, dan OTP.",
-					"Notifikasi di dalam aplikasi.",
 				],
 			},
 			paragraphs: {
