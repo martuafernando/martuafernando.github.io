@@ -52,8 +52,8 @@ export const contractReview: Project = {
 		id: "Developer",
 	},
 	engagement: {
-		en: "Hackathon team project",
-		id: "Proyek tim hackathon",
+		en: "Solo hackathon project",
+		id: "Proyek solo hackathon",
 	},
 	stack: ["Python", "Django", "PostgreSQL", "OpenContracts"],
 	delivered: {
@@ -84,11 +84,11 @@ export const contractReview: Project = {
 			paragraphs: {
 				en: [
 					"Reading contracts by hand is slow, and an AI answer is hard to trust if it cannot show where it came from.",
-					"Our team submitted it to the Qwen Conference Indonesia 2026 x Lintasarta Hackathon and was selected as a finalist for the on-site round in Jakarta.",
+					"I submitted it to the Qwen Conference Indonesia 2026 x Lintasarta Hackathon and was selected as a finalist for the on-site round in Jakarta.",
 				],
 				id: [
 					"Membaca kontrak satu per satu itu lambat, dan jawaban AI sulit dipercaya kalau tidak bisa menunjukkan sumbernya.",
-					"Tim kami mendaftarkannya ke Qwen Conference Indonesia 2026 x Lintasarta Hackathon dan terpilih sebagai finalis untuk babak on-site di Jakarta.",
+					"Saya mendaftarkannya ke Qwen Conference Indonesia 2026 x Lintasarta Hackathon dan terpilih sebagai finalis untuk babak on-site di Jakarta.",
 				],
 			},
 		},
