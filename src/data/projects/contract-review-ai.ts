@@ -5,8 +5,8 @@ export const contractReview: Project = {
 	title: "AI Contract Review",
 	detailTitle: "AI Contract Review",
 	eyebrow: {
-		en: "Private project · 2026",
-		id: "Proyek privat · 2026",
+		en: "Hackathon finalist · 2026",
+		id: "Finalis hackathon · 2026",
 	},
 	year: "2026",
 	summary: {
@@ -52,8 +52,8 @@ export const contractReview: Project = {
 		id: "Developer",
 	},
 	engagement: {
-		en: "Private project",
-		id: "Proyek privat",
+		en: "Hackathon team project",
+		id: "Proyek tim hackathon",
 	},
 	stack: ["Python", "Django", "PostgreSQL", "OpenContracts"],
 	delivered: {
@@ -84,9 +84,11 @@ export const contractReview: Project = {
 			paragraphs: {
 				en: [
 					"Reading contracts by hand is slow, and an AI answer is hard to trust if it cannot show where it came from.",
+					"Our team submitted it to the Qwen Conference Indonesia 2026 x Lintasarta Hackathon and was selected as a finalist for the on-site round in Jakarta.",
 				],
 				id: [
 					"Membaca kontrak satu per satu itu lambat, dan jawaban AI sulit dipercaya kalau tidak bisa menunjukkan sumbernya.",
+					"Tim kami mendaftarkannya ke Qwen Conference Indonesia 2026 x Lintasarta Hackathon dan terpilih sebagai finalis untuk babak on-site di Jakarta.",
 				],
 			},
 		},
