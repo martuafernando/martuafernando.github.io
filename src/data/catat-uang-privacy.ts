@@ -23,8 +23,8 @@ export const catatUangPrivacy: PolicyDocument = {
 	},
 
 	summary: {
-		en: "catat_uang keeps your financial records on your phone and nowhere else. There is no account, no server, and no analytics — the app cannot send your data anywhere, because it ships without permission to use the network at all.",
-		id: "catat_uang menyimpan catatan keuangan Anda di ponsel Anda dan tidak di tempat lain. Tidak ada akun, tidak ada server, dan tidak ada analitik — aplikasi ini tidak bisa mengirim data Anda ke mana pun, karena dirilis tanpa izin akses jaringan sama sekali.",
+		en: "catat_uang keeps your financial records on your phone and nowhere else. There is no account, no server and no analytics. The app cannot send your data anywhere because it has no permission to use the network.",
+		id: "catat_uang menyimpan catatan keuangan Anda di ponsel Anda dan tidak di tempat lain. Tidak ada akun, server, maupun analitik. Aplikasi ini tidak bisa mengirim data Anda ke mana pun karena tidak punya izin akses jaringan.",
 	},
 
 	effectiveDate: "2026-08-25",
@@ -55,7 +55,10 @@ export const catatUangPrivacy: PolicyDocument = {
 		},
 		{
 			label: { en: "Developer", id: "Pengembang" },
-			value: { en: "Martua Fernando", id: "Martua Fernando" },
+			value: {
+				en: "Martua Fernando",
+				id: "Martua Fernando",
+			},
 		},
 	],
 
@@ -68,11 +71,11 @@ export const catatUangPrivacy: PolicyDocument = {
 			},
 			paragraphs: {
 				en: [
-					"catat_uang is an offline personal finance app. Everything you record — accounts, transactions, categories, notes — is written to a database stored in the app's private storage on your own phone.",
+					"catat_uang is an offline personal finance app. Everything you record (accounts, transactions, categories, notes) is written to a database stored in the app's private storage on your own phone.",
 					"I do not operate a server for this app. I do not receive your data, I cannot read it, and there is no copy of it anywhere I can reach. If you uninstall the app, that data is gone.",
 				],
 				id: [
-					"catat_uang adalah aplikasi keuangan pribadi yang bekerja luring (offline). Semua yang Anda catat — akun, transaksi, kategori, catatan — ditulis ke sebuah basis data di penyimpanan privat aplikasi pada ponsel Anda sendiri.",
+					"catat_uang adalah aplikasi keuangan pribadi yang bekerja luring (offline). Semua yang Anda catat (akun, transaksi, kategori, catatan) ditulis ke sebuah basis data di penyimpanan privat aplikasi pada ponsel Anda sendiri.",
 					"Saya tidak mengoperasikan server apa pun untuk aplikasi ini. Saya tidak menerima data Anda, tidak dapat membacanya, dan tidak ada salinannya di tempat mana pun yang bisa saya akses. Jika Anda menghapus aplikasi ini, data tersebut ikut hilang.",
 				],
 			},
@@ -86,10 +89,10 @@ export const catatUangPrivacy: PolicyDocument = {
 			},
 			paragraphs: {
 				en: [
-					"The app stores only what you enter or import yourself. It never asks for your name, email, phone number, or any bank credential — there is no sign-up and no login screen.",
+					"The app stores only what you enter or import yourself. It never asks for your name, email, phone number, or any bank credential. There is no sign-up or login screen.",
 				],
 				id: [
-					"Aplikasi hanya menyimpan apa yang Anda masukkan atau impor sendiri. Aplikasi tidak pernah meminta nama, email, nomor telepon, atau kredensial perbankan apa pun — tidak ada pendaftaran maupun halaman masuk.",
+					"Aplikasi hanya menyimpan apa yang Anda masukkan atau impor sendiri. Aplikasi tidak pernah meminta nama, email, nomor telepon, atau kredensial perbankan apa pun. Tidak ada pendaftaran maupun halaman masuk.",
 				],
 			},
 			checks: {
@@ -118,11 +121,11 @@ export const catatUangPrivacy: PolicyDocument = {
 			},
 			paragraphs: {
 				en: [
-					"This is not only a promise — it is enforced by Android. The released build of catat_uang does not declare the INTERNET permission, so the operating system itself blocks the app from opening any network connection.",
+					"Android enforces this. The released build of catat_uang does not declare the INTERNET permission, so the operating system itself blocks the app from opening any network connection.",
 					"That means there is no upload, no sync, no backup to a cloud of mine, no crash reporting, and no advertising or analytics SDK. You can verify this yourself: check the app's permission list on Google Play or in your phone's app settings.",
 				],
 				id: [
-					"Ini bukan sekadar janji — Android yang menegakkannya. Versi rilis catat_uang tidak mendeklarasikan izin INTERNET, sehingga sistem operasi sendiri yang memblokir aplikasi dari membuka koneksi jaringan apa pun.",
+					"Hal ini diberlakukan oleh Android. Versi rilis catat_uang tidak mendeklarasikan izin INTERNET, sehingga sistem operasi sendiri yang memblokir aplikasi dari membuka koneksi jaringan apa pun.",
 					"Artinya tidak ada unggahan, tidak ada sinkronisasi, tidak ada cadangan ke cloud milik saya, tidak ada pelaporan kerusakan (crash report), dan tidak ada SDK iklan maupun analitik. Anda dapat memeriksanya sendiri: lihat daftar izin aplikasi di Google Play atau di pengaturan aplikasi pada ponsel Anda.",
 				],
 			},
@@ -136,11 +139,11 @@ export const catatUangPrivacy: PolicyDocument = {
 			},
 			paragraphs: {
 				en: [
-					"catat_uang can read a bank statement PDF and turn it into transactions. You choose the file through Android's own file picker, which grants the app access to that single file and nothing else — the app never browses your storage on its own.",
+					"catat_uang can read a bank statement PDF and turn it into transactions. You choose the file through Android's own file picker, which grants the app access to that single file and nothing else. The app never browses your storage on its own.",
 					"The PDF is parsed entirely on your phone. Only the transactions extracted from it are saved into the local database. The statement is not uploaded, and it is not copied into the app's permanent storage.",
 				],
 				id: [
-					"catat_uang dapat membaca PDF mutasi rekening dan mengubahnya menjadi transaksi. Anda memilih berkasnya melalui pemilih berkas bawaan Android, yang memberi aplikasi akses hanya ke satu berkas itu dan tidak ke yang lain — aplikasi tidak pernah menelusuri penyimpanan Anda sendiri.",
+					"catat_uang dapat membaca PDF mutasi rekening dan mengubahnya menjadi transaksi. Anda memilih berkasnya melalui pemilih berkas bawaan Android, yang memberi aplikasi akses hanya ke satu berkas itu dan tidak ke yang lain. Aplikasi tidak pernah menelusuri penyimpanan Anda sendiri.",
 					"PDF tersebut diproses sepenuhnya di ponsel Anda. Hanya transaksi hasil ekstraksinya yang disimpan ke basis data lokal. Berkas mutasi tidak diunggah dan tidak disalin ke penyimpanan permanen aplikasi.",
 				],
 			},
@@ -155,11 +158,11 @@ export const catatUangPrivacy: PolicyDocument = {
 			paragraphs: {
 				en: [
 					"The local database is encrypted with SQLCipher using a 256-bit key generated randomly on your device the first time the app runs. The key is held in the Android keystore, protected by the system's own hardware-backed encryption, and never leaves the phone.",
-					"Android also isolates the app's storage from other apps. Still, no encryption protects against someone who already has your unlocked phone — please keep a screen lock enabled.",
+					"Android also isolates the app's storage from other apps. Still, no encryption protects against someone who already has your unlocked phone. Please keep a screen lock enabled.",
 				],
 				id: [
 					"Basis data lokal dienkripsi menggunakan SQLCipher dengan kunci 256-bit yang dibuat secara acak di perangkat Anda saat aplikasi pertama kali dijalankan. Kunci tersebut disimpan di keystore Android, dilindungi enkripsi berbasis perangkat keras milik sistem, dan tidak pernah keluar dari ponsel.",
-					"Android juga mengisolasi penyimpanan aplikasi dari aplikasi lain. Meski begitu, tidak ada enkripsi yang melindungi dari orang yang sudah memegang ponsel Anda dalam keadaan terbuka — mohon tetap aktifkan kunci layar.",
+					"Android juga mengisolasi penyimpanan aplikasi dari aplikasi lain. Meski begitu, tidak ada enkripsi yang melindungi dari orang yang sudah memegang ponsel Anda dalam keadaan terbuka. Mohon tetap aktifkan kunci layar.",
 				],
 			},
 		},
@@ -236,10 +239,10 @@ export const catatUangPrivacy: PolicyDocument = {
 			},
 			paragraphs: {
 				en: [
-					"If a future version of the app ever changes how data is handled — for example by adding an optional backup — this page will be updated before that version is released, and the date above will change with it.",
+					"If a future version of the app ever changes how data is handled (for example by adding an optional backup), this page will be updated before that version is released, and the date above will change with it.",
 				],
 				id: [
-					"Jika versi aplikasi di masa depan mengubah cara data ditangani — misalnya dengan menambahkan pencadangan opsional — halaman ini akan diperbarui sebelum versi tersebut dirilis, dan tanggal di atas akan ikut berubah.",
+					"Jika versi aplikasi di masa depan mengubah cara data ditangani (misalnya dengan menambahkan pencadangan opsional), halaman ini akan diperbarui sebelum versi tersebut dirilis, dan tanggal di atas akan ikut berubah.",
 				],
 			},
 		},

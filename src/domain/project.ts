@@ -15,7 +15,7 @@ export interface CaseSegment {
 
 export interface ProjectImage {
 	src: string;
-	alt: string;
+	alt: Localized;
 	width: number;
 	height: number;
 }
@@ -23,6 +23,8 @@ export interface ProjectImage {
 export interface ProjectLinks {
 	live?: string;
 	source?: string;
+	/** Caveat shown under the action buttons, e.g. a third-party dependency. */
+	liveNote?: Localized;
 }
 
 export interface Project {
@@ -31,8 +33,8 @@ export interface Project {
 	title: string;
 	/** Headline shown on the detail page. */
 	detailTitle: string;
-	/** Small kicker, e.g. "Enterprise · 2024". */
-	eyebrow: string;
+	/** Small kicker, e.g. "Personal · 2026". */
+	eyebrow: Localized;
 	year: string;
 	/** Summary used on the detail page. */
 	summary: Localized;
@@ -43,7 +45,7 @@ export interface Project {
 	cover: ProjectImage;
 	/** Detail-page gallery screenshots. */
 	gallery?: ProjectImage[];
-	role: string;
+	role: Localized;
 	engagement: Localized;
 	stack: string[];
 	delivered: Localized<string[]>;

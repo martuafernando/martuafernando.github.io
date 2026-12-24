@@ -33,11 +33,11 @@ export const Experience = component$(() => {
 							style={`--d:${i * 70}ms`}
 						>
 							<div class="when">
-								<span>{n.period}</span>
+								<span>{t(n.period, l)}</span>
 								{n.badge && <span class="badge">{t(n.badge, l)}</span>}
 							</div>
 							<h3>{t(n.title, l)}</h3>
-							<div class="org">{n.org}</div>
+							<div class="org">{t(n.org, l)}</div>
 							{n.points && <p class="xp-line">{t(n.points, l)[0]}</p>}
 							{(n.subRoles || (n.points && n.points.en.length > 1)) && (
 								<details class="xp-more">
@@ -50,7 +50,7 @@ export const Experience = component$(() => {
 											{n.subRoles.map((s) => (
 												<div class="sub" key={t(s.role, "en")}>
 													<div class="r">{t(s.role, l)}</div>
-													<div class="meta">{s.meta}</div>
+													<div class="meta">{t(s.meta, l)}</div>
 												</div>
 											))}
 										</div>

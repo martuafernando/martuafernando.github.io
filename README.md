@@ -17,7 +17,7 @@ Copy `.env.example` to `.env.local` and set `GOOGLE_ANALYTICS_ID` if you want an
 
 Everything shown on the site is plain TypeScript under `src/data/` (profile and copy in `site.ts`, jobs in `experiences.ts`, one file per project in `projects/`). Each string has an English and an Indonesian version.
 
-- **CV:** replace `public/files/martua-fernando-cv.pdf`.
+- **CV:** there is no file; the hero's LinkedIn button links to `profile.linkedinUrl` in `site.ts`.
 - **Photo:** replace `public/images/about/martua.jpg`.
 - **Add a project:** create `src/data/projects/<slug>.ts` and register it in `src/data/projects/index.ts`.
 

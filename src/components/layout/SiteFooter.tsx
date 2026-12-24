@@ -1,6 +1,6 @@
-import { component$ } from "@builder.io/qwik";
+import { component$, useSignal, useVisibleTask$ } from "@builder.io/qwik";
 import { CopyEmail } from "./CopyEmail";
-import { ArrowUpRight, DownloadIcon, socialIcons } from "../ui/icons";
+import { ArrowUpRight, socialIcons } from "../ui/icons";
 import { profile, socials } from "~/data/site";
 import { t, ui, useLang } from "~/i18n";
 
@@ -8,6 +8,12 @@ import { t, ui, useLang } from "~/i18n";
 export const SiteFooter = component$(() => {
 	const lang = useLang();
 	const l = lang.value;
+	// The static build bakes in its own year; refresh it in the browser.
+	const year = useSignal(new Date().getFullYear());
+	// eslint-disable-next-line qwik/no-use-visible-task
+	useVisibleTask$(() => {
+		year.value = new Date().getFullYear();
+	});
 	return (
 		<footer class="site-footer" id="contact">
 			<div class="wrap">
@@ -33,20 +39,24 @@ export const SiteFooter = component$(() => {
 						{socials.map((s) => {
 							const Icon = socialIcons[s.icon];
 							return (
-								<a key={s.label} href={s.href} target="_blank" rel="noopener">
+								<a
+									key={s.label}
+									href={s.href}
+									target="_blank"
+									rel="noopener noreferrer"
+								>
 									<Icon />
 									{s.label}
+									<span class="visually-hidden">{t(ui.opensInNewTab, l)}</span>
 								</a>
 							);
 						})}
-						<a href={profile.cv.href} download={profile.cv.filename}>
-							<DownloadIcon />
-							{t(ui.downloadCv, l)}
-						</a>
 					</div>
 				</div>
 				<div class="footer-bottom">
-					<span>© 2026 Martua Fernando</span>
+					<span>
+						© {year.value} {profile.name}
+					</span>
 					<span>{t(ui.footerNote, l)}</span>
 				</div>
 			</div>

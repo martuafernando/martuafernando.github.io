@@ -2,14 +2,14 @@ import type { Localized } from "~/i18n";
 
 export interface SubRole {
 	role: Localized;
-	meta: string;
+	meta: Localized;
 }
 
 export interface TimelineNode {
-	period: string;
+	period: Localized;
 	badge?: Localized;
 	title: Localized;
-	org: string;
+	org: Localized;
 	current?: boolean;
 	subRoles?: SubRole[];
 	points?: Localized<string[]>;

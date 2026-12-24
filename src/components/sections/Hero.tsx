@@ -1,5 +1,5 @@
 import { component$ } from "@builder.io/qwik";
-import { ArrowRight, ArrowUpRight, DownloadIcon } from "../ui/icons";
+import { ArrowRight, ArrowUpRight, LinkedInIcon } from "../ui/icons";
 import { timeline } from "~/data/experiences";
 import { hero, profile, trusted } from "~/data/site";
 import { t, ui, useLang } from "~/i18n";
@@ -31,12 +31,13 @@ export const Hero = component$(() => {
 							<ArrowRight />
 						</a>
 						<a
-							class="btn btn-ghost"
-							href={profile.cv.href}
-							download={profile.cv.filename}
+							class="btn btn-ghost btn-icon"
+							href={profile.linkedinUrl}
+							target="_blank"
+							rel="noopener noreferrer"
+							aria-label={`LinkedIn ${t(ui.opensInNewTab, l)}`}
 						>
-							{t(ui.downloadCv, l)}
-							<DownloadIcon />
+							<LinkedInIcon />
 						</a>
 						<a class="tlink" href="#contact">
 							{t(ui.orGetInTouch, l)}
@@ -48,7 +49,7 @@ export const Hero = component$(() => {
 					<p class="hero-proof">
 						<span class="k">{t(ui.now, l)}</span>
 						<span>
-							{t(current.title, l)} · {current.org}
+							{t(current.title, l)} · {t(current.org, l)}
 						</span>
 					</p>
 					<div class="hero-meta">
@@ -75,7 +76,7 @@ export const Hero = component$(() => {
 											{org.logo ? (
 												<img
 													src={org.logo.src}
-													alt={org.logo.alt}
+													alt={t(org.logo.alt, l)}
 													width={org.logo.width}
 													height={org.logo.height}
 													loading="lazy"

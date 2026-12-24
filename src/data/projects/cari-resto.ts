@@ -4,125 +4,154 @@ export const cariResto: Project = {
 	slug: "cari-resto",
 	title: "Cari Resto",
 	detailTitle: "Cari Resto",
-	eyebrow: "Personal · 2023",
+	eyebrow: {
+		en: "Dicoding course project · 2023",
+		id: "Proyek kelas Dicoding · 2023",
+	},
 	year: "2023",
 	summary: {
-		en: "A fast, framework-free restaurant discovery app — search, filter, and map nearby places to eat, with zero build step and instant loads.",
-		id: "Aplikasi cari restoran yang ngebut tanpa framework — cari, filter, dan lihat tempat makan terdekat di peta, tanpa build step dan langsung kebuka.",
+		en: "A restaurant catalogue you can install on your phone. Browse restaurants, read reviews and save your favourites. Written in plain JavaScript.",
+		id: "Katalog restoran yang bisa dipasang di ponsel. Lihat daftar restoran, baca ulasan, dan simpan favorit Anda. Ditulis dengan JavaScript biasa.",
 	},
 	cardSummary: {
-		en: "Find, filter, and map nearby places to eat. Zero dependencies.",
-		id: "Cari, filter, dan lihat tempat makan terdekat di peta. Tanpa dependency.",
+		en: "An installable restaurant catalogue with saved favourites.",
+		id: "Katalog restoran yang bisa dipasang, lengkap dengan daftar favorit.",
 	},
-	tags: ["HTML5", "CSS3", "JavaScript"],
+	tags: ["JavaScript", "PWA", "IndexedDB"],
 	cover: {
 		src: "/images/projects/cari-resto/cover.webp",
-		alt: "Cari Resto app on a phone showing nearby restaurants on a map",
+		alt: {
+			en: "Cari Resto home page: search banner, feature cards and restaurant list",
+			id: "Beranda Cari Resto: banner pencarian, kartu fitur, dan daftar restoran",
+		},
 		width: 900,
-		height: 1600,
+		height: 563,
 	},
 	gallery: [
 		{
 			src: "/images/projects/cari-resto/home-page.webp",
-			alt: "Cari Resto home page showing search and filter UI",
+			alt: {
+				en: "Full home page with hero banner, feature cards and a grid of restaurants",
+				id: "Halaman beranda lengkap dengan banner, kartu fitur, dan kumpulan restoran",
+			},
 			width: 900,
 			height: 1600,
 		},
 		{
 			src: "/images/projects/cari-resto/detail-page.webp",
-			alt: "Cari Resto detail page showing restaurant information",
+			alt: {
+				en: "Restaurant detail page with description, address, menu and a favourite button",
+				id: "Halaman detail restoran dengan deskripsi, alamat, menu, dan tombol favorit",
+			},
 			width: 1600,
 			height: 900,
 		},
 		{
 			src: "/images/projects/cari-resto/favorite-page.webp",
-			alt: "Cari Resto favorite page showing saved restaurants",
+			alt: {
+				en: "Favourites page listing three saved restaurants",
+				id: "Halaman favorit berisi tiga restoran tersimpan",
+			},
 			width: 1600,
 			height: 900,
 		},
 	],
-	role: "Designer & Developer",
+	role: { en: "Designer & Developer", id: "Desainer & Pengembang" },
 	engagement: {
-		en: "Solo project",
-		id: "Proyek mandiri",
+		en: "Solo course submission",
+		id: "Tugas kelas mandiri",
 	},
-	stack: ["HTML5", "CSS3", "JavaScript", "Geolocation API"],
+	stack: [
+		"JavaScript",
+		"Web Components",
+		"Service Worker",
+		"IndexedDB (idb)",
+		"webpack",
+		"Jasmine + Karma",
+		"CodeceptJS",
+	],
 	delivered: {
 		en: [
-			"Search & filter UI",
-			"Map integration",
-			"Responsive layout",
-			"No-framework build",
+			"Installable PWA with offline caching",
+			"Favourites stored in IndexedDB",
+			"Restaurant details and reviews",
+			"Unit, integration and end-to-end tests",
 		],
 		id: [
-			"UI pencarian & filter",
-			"Integrasi peta",
-			"Layout responsif",
-			"Build tanpa framework",
+			"PWA yang dapat diinstal dengan cache offline",
+			"Favorit tersimpan di IndexedDB",
+			"Detail dan ulasan restoran",
+			"Unit, integration, dan end-to-end test",
 		],
 	},
 	links: {
 		live: "https://martuafernando.github.io/katalog-restoran/",
-		source: "https://github.com/martuafernando",
+		source: "https://github.com/martuafernando/katalog-restoran",
+		liveNote: {
+			en: "The demo loads its data from Dicoding's public restaurant API. If that service is down or blocks the request, the list will not appear.",
+			id: "Demo mengambil data dari API restoran publik milik Dicoding. Jika layanan tersebut tidak aktif atau menolak permintaan, daftar restoran tidak akan muncul.",
+		},
 	},
 	caseStudy: [
 		{
-			segLabel: { en: "The problem", id: "Masalahnya" },
-			heading: { en: "Why it needed building", id: "Latar Belakang" },
+			segLabel: { en: "The problem", id: "Masalah" },
+			heading: { en: "Why it needed building", id: "Latar belakang" },
 			paragraphs: {
 				en: [
-					"Finding a good place to eat nearby usually means switching between several heavy apps. The need for something simple with easy, fast access makes for an interesting case study for implementing and learning about PWAs.",
+					"I made this for a Dicoding course. The task was a restaurant catalogue that works as a Progressive Web App and has automated tests.",
 				],
 				id: [
-					"Nyari tempat makan enak di sekitar biasanya harus bolak-balik buka beberapa aplikasi yang berat. Kebutuhan akan sesuatu yang simpel, gampang diakses, dan cepat ini jadi studi kasus menarik buat belajar dan menerapkan PWA.",
+					"Ini tugas dari kelas Dicoding: membuat katalog restoran berbentuk Progressive Web App yang punya pengujian otomatis.",
 				],
 			},
 		},
 		{
 			segLabel: { en: "My role", id: "Peran" },
-			heading: {
-				en: "What I contributed",
-				id: "Yang dikerjakan",
-			},
+			heading: { en: "What I contributed", id: "Yang dikerjakan" },
 			paragraphs: {
 				en: [
-					"This is a solo project: I designed the interface and built the website using HTML, CSS, and vanilla JavaScript. I focused on implementing PWA technology and an instant search-and-filter flow, with a responsive layout from mobile to desktop.",
+					"I designed and built it myself with HTML, CSS and JavaScript. I used Web Components instead of a UI framework, and webpack to bundle it.",
 				],
 				id: [
-					"Ini proyek solo: tampilan dirancang dan web dibangun sendiri dengan HTML, CSS, dan vanilla JavaScript, dengan fokus pada penerapan PWA, alur cari-dan-filter yang instan, dan layout responsif dari ponsel sampai desktop.",
+					"Saya mendesain dan membuatnya sendiri dengan HTML, CSS, dan JavaScript. Saya memakai Web Components, bukan framework UI, dan webpack untuk bundling.",
 				],
 			},
 		},
 		{
-			segLabel: { en: "The build", id: "Proses Pembuatan" },
+			segLabel: { en: "The build", id: "Proses pembuatan" },
 			heading: { en: "What I built", id: "Yang dibangun" },
 			checks: {
 				en: [
-					"A Progressive Web App (PWA) with offline support and installability.",
-					"A responsive search + filter interface with no framework overhead.",
-					"A mobile-first layout that stays fast on slow connections.",
+					"It can be installed, and caches its files for offline use.",
+					"Favourites are saved in the browser with IndexedDB.",
+					"Images load as you scroll, and the layout works on phones and desktops.",
+					"Unit, integration and end-to-end tests for the favourites feature.",
 				],
 				id: [
-					"Progressive Web App (PWA) yang bisa dipakai offline dan diinstal.",
-					"Tampilan cari + filter yang responsif, tanpa beban framework.",
-					"Layout mobile-first yang tetap ngebut walau koneksi lemot.",
+					"Bisa dipasang, dan file-nya disimpan di cache untuk dipakai offline.",
+					"Daftar favorit disimpan di browser dengan IndexedDB.",
+					"Gambar dimuat saat dibutuhkan, dan tampilannya pas di ponsel maupun desktop.",
+					"Unit, integration, dan end-to-end test untuk fitur favorit.",
 				],
 			},
 		},
 		{
 			segLabel: { en: "Outcome", id: "Hasil" },
-			heading: { en: "Impact", id: "Dampak" },
+			heading: { en: "What I took away", id: "Pelajaran" },
 			impact: [
-				{ value: "0", label: { en: "dependencies", id: "dependency" } },
-				{ value: "<1s", label: { en: "first paint", id: "first paint" } },
-				{ value: "100%", label: { en: "responsive", id: "responsif" } },
+				{ value: "PWA", label: { en: "installable", id: "dapat diinstal" } },
+				{
+					value: "3",
+					label: { en: "levels of testing", id: "tingkat pengujian" },
+				},
+				{ value: "0", label: { en: "UI frameworks", id: "framework UI" } },
 			],
 			paragraphs: {
 				en: [
-					"Building without a framework forced me to understand what frameworks actually buy you — and where they're overkill. I came away with sharper fundamentals in the DOM, state, and CSS layout, and a real appreciation for how much you can ship with the platform alone when performance matters.",
+					"Without a framework I had to set up components, caching, storage and tests myself, which taught me how the browser handles each of them.",
 				],
 				id: [
-					"Membangun tanpa framework membuat jelas apa sebenarnya yang ditawarkan framework — dan kapan itu malah berlebihan. Hasilnya, fondasi di DOM, state, dan layout CSS jadi lebih kuat, dan makin terasa betapa banyak yang bisa dirilis cuma dengan fitur bawaan browser kalau performa memang penting.",
+					"Tanpa framework, saya harus menyiapkan sendiri komponen, cache, penyimpanan, dan pengujian. Dari situ saya jadi paham cara kerja browser.",
 				],
 			},
 		},

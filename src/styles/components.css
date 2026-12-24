@@ -169,6 +169,15 @@ footer[id] {
 	color: var(--accent-text);
 }
 
+.hero-cta .btn-icon {
+	width: var(--tap);
+	padding: 0;
+}
+.btn-icon svg {
+	width: 1.25rem;
+	height: 1.25rem;
+}
+
 .tlink {
 	position: relative;
 	color: var(--text);
@@ -260,6 +269,12 @@ footer[id] {
 		visibility 0.2s;
 }
 body.menu-open .nav-links {
+	/* Visible at once, so the first link can take focus. */
+	transition:
+		transform 0.2s,
+		opacity 0.2s;
+}
+body.menu-open .nav-links {
 	transform: none;
 	opacity: 1;
 	visibility: visible;
@@ -314,7 +329,14 @@ body.menu-open .nav-links {
 	width: 19px;
 	height: 19px;
 }
-.theme-toggle .icon-sun {
+.theme-toggle .icon-sun,
+.theme-toggle .to-light {
+	display: none;
+}
+[data-theme="dark"] .theme-toggle .to-light {
+	display: block;
+}
+[data-theme="dark"] .theme-toggle .to-dark {
 	display: none;
 }
 [data-theme="dark"] .theme-toggle .icon-sun {
@@ -389,7 +411,7 @@ body.menu-open .menu-btn span:nth-child(3) {
 .hero {
 	position: relative;
 	padding-top: calc(var(--nav-h) + clamp(3.5rem, 9vw, 7rem));
-	padding-bottom: var(--section-y);
+	padding-bottom: var(--s-7);
 	overflow: hidden;
 }
 /* Decoration: a pale accent glow plus a dot grid that fades out downward. */
@@ -779,7 +801,7 @@ body.menu-open .menu-btn span:nth-child(3) {
 	font-weight: 600;
 	color: var(--accent-text);
 }
-.values .value h4 {
+.values .value h3 {
 	font-family: var(--font-sans);
 	font-size: 1.05rem;
 	font-weight: 600;
@@ -850,6 +872,9 @@ body.menu-open .menu-btn span:nth-child(3) {
 	color: var(--accent-text);
 }
 .pcard:hover h3 svg {
+	transform: translateX(3px);
+}
+.pcard-more:hover h3 svg {
 	transform: translate(2px, -2px);
 }
 .pcard .summary {
@@ -1249,24 +1274,20 @@ body.menu-open .menu-btn span:nth-child(3) {
 	font-family: var(--font-sans);
 }
 
-/* Visible by default; hidden start state applies only once JS adds `reveal-ready`. */
+/* Content is never hidden: once JS adds `reveal-ready`, blocks below the fold
+   only sit slightly low until they scroll into view. */
 .reveal {
-	transition:
-		opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1),
-		transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+	transition: transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
 	transition-delay: var(--d, 0ms);
 }
 .reveal-ready .reveal {
-	opacity: 0;
 	transform: translateY(14px);
 }
 .reveal-ready .reveal[data-revealed="true"] {
-	opacity: 1;
 	transform: none;
 }
 @media (prefers-reduced-motion: reduce) {
 	.reveal-ready .reveal {
-		opacity: 1 !important;
 		transform: none !important;
 		transition: none;
 	}
@@ -1538,7 +1559,7 @@ body.menu-open .menu-btn span:nth-child(3) {
 	display: grid;
 	grid-template-columns: minmax(0, 1fr);
 	gap: var(--s-4);
-	margin-top: var(--s-4);
+	margin-top: var(--s-5);
 }
 .gallery-grid .shot {
 	aspect-ratio: var(--ar, 4/3);
@@ -1700,7 +1721,8 @@ body.menu-open .menu-btn span:nth-child(3) {
 	.work-list {
 		grid-template-columns: repeat(2, minmax(0, 1fr));
 	}
-	.pcard-more {
+	/* Spans the row only when it would otherwise sit alone on it. */
+	.pcard-more:nth-child(odd) {
 		grid-column: 1 / -1;
 		flex-direction: row;
 		align-items: center;
@@ -1747,6 +1769,8 @@ body.menu-open .menu-btn span:nth-child(3) {
 	}
 	.about-photo {
 		width: 100%;
+		position: sticky;
+		top: calc(var(--nav-h) + var(--s-6));
 	}
 
 	.xp-layout {
@@ -1832,6 +1856,48 @@ body.menu-open .menu-btn span:nth-child(3) {
 			display: none;
 		}
 	}
+}
+
+.skip-link {
+	position: absolute;
+	top: var(--s-2);
+	left: var(--s-2);
+	z-index: 200;
+	padding: var(--s-2) var(--s-4);
+	border-radius: var(--radius-sm);
+	background: var(--btn);
+	color: var(--btn-ink);
+	font-weight: 600;
+	transform: translateY(-200%);
+}
+.skip-link:focus {
+	transform: none;
+}
+main:focus {
+	outline: none;
+}
+
+.fact-list {
+	display: flex;
+	flex-direction: column;
+	gap: var(--s-4);
+}
+.live-note {
+	font-size: 0.9375rem;
+	color: var(--text-muted);
+	max-width: 40ch;
+}
+
+.not-found {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: var(--s-4);
+	padding-top: calc(var(--nav-h) + var(--section-y));
+	min-height: 60vh;
+}
+.not-found h1 {
+	font-size: var(--h2-size);
 }
 
 /* Clickable surfaces carry a soft shadow that deepens on hover. */

@@ -26,7 +26,7 @@ export const ProjectDetail = component$<ProjectDetailProps>(
 						</Link>
 						<div class="proj-head">
 							<div class="lead">
-								<span class="eyebrow reveal">{project.eyebrow}</span>
+								<span class="eyebrow reveal">{t(project.eyebrow, l)}</span>
 								<h1 class="reveal" style="--d:60ms">
 									{project.detailTitle}
 								</h1>
@@ -42,7 +42,7 @@ export const ProjectDetail = component$<ProjectDetailProps>(
 									</div>
 									<div class="fact">
 										<span class="k">{t(ui.role, l)}</span>
-										<span class="v">{project.role}</span>
+										<span class="v">{t(project.role, l)}</span>
 									</div>
 								</div>
 								<div class="fact-row">
@@ -57,10 +57,13 @@ export const ProjectDetail = component$<ProjectDetailProps>(
 											class="btn btn-primary"
 											href={project.links.live}
 											target="_blank"
-											rel="noopener"
+											rel="noopener noreferrer"
 										>
 											{t(ui.liveDemo, l)}
 											<ArrowUpRight />
+											<span class="visually-hidden">
+												{t(ui.opensInNewTab, l)}
+											</span>
 										</a>
 									)}
 									{project.links.source && (
@@ -68,12 +71,18 @@ export const ProjectDetail = component$<ProjectDetailProps>(
 											class="btn btn-ghost"
 											href={project.links.source}
 											target="_blank"
-											rel="noopener"
+											rel="noopener noreferrer"
 										>
 											<GitHubIcon /> {t(ui.source, l)}
+											<span class="visually-hidden">
+												{t(ui.opensInNewTab, l)}
+											</span>
 										</a>
 									)}
 								</div>
+								{project.links.liveNote && (
+									<p class="live-note">{t(project.links.liveNote, l)}</p>
+								)}
 							</div>
 						</div>
 					</div>
@@ -81,7 +90,7 @@ export const ProjectDetail = component$<ProjectDetailProps>(
 
 				<section class="wrap proj-cover reveal">
 					<div class="media">
-						<ProjectMedia project={project} />
+						<ProjectMedia project={project} eager />
 					</div>
 				</section>
 
@@ -140,7 +149,7 @@ export const ProjectDetail = component$<ProjectDetailProps>(
 					{project.gallery && project.gallery.length > 0 && (
 						<div class="gallery reveal">
 							<span class="eyebrow">{t(ui.gallery, l)}</span>
-							<div class="gallery-grid" style="margin-top:1.4rem">
+							<div class="gallery-grid">
 								{project.gallery.map((shot, i) => (
 									<div
 										class={["shot", shot.height > shot.width && "portrait"]}
@@ -149,7 +158,7 @@ export const ProjectDetail = component$<ProjectDetailProps>(
 									>
 										<img
 											src={shot.src}
-											alt={shot.alt}
+											alt={t(shot.alt, l)}
 											width={shot.width}
 											height={shot.height}
 											loading="lazy"
@@ -162,7 +171,7 @@ export const ProjectDetail = component$<ProjectDetailProps>(
 					)}
 				</section>
 
-				<nav class="proj-nav" aria-label="Project navigation">
+				<nav class="proj-nav" aria-label={t(ui.projectNav, l)}>
 					<div class="wrap">
 						{prev && (
 							<Link class="prev" href={`/projects/${prev.slug}/`}>

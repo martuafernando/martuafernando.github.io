@@ -9,6 +9,7 @@ export const Work = component$(() => {
 	const projects = getProjects();
 	const lang = useLang();
 	const l = lang.value;
+	const github = socials.find((s) => s.icon === "github");
 
 	return (
 		<section class="section" id="work">
@@ -25,9 +26,9 @@ export const Work = component$(() => {
 					<a
 						class="pcard pcard-more reveal"
 						style={`--d:${projects.length * 80}ms`}
-						href={socials[0].href}
+						href={github?.href}
 						target="_blank"
-						rel="noopener"
+						rel="noopener noreferrer"
 					>
 						<div class="pcard-body">
 							<h3>
@@ -35,6 +36,7 @@ export const Work = component$(() => {
 								<ArrowUpRight />
 							</h3>
 							<p class="summary">{t(ui.moreOnGithubSub, l)}</p>
+							<span class="visually-hidden">{t(ui.opensInNewTab, l)}</span>
 						</div>
 					</a>
 				</div>

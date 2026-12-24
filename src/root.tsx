@@ -22,10 +22,11 @@ export default component$(() => {
 		<QwikCityProvider>
 			<head>
 				<meta charset="utf-8" />
+				<meta name="theme-color" content="#ffffff" />
 				{/* Set theme before paint to avoid a flash of the wrong theme. */}
 				<script
 					// biome-ignore lint/security/noDangerouslySetInnerHtml: pre-paint theme + lang guard
-					dangerouslySetInnerHTML={`(function(){var el=document.documentElement;try{el.dataset.theme=localStorage.getItem('fs-theme')||'light';el.lang=localStorage.getItem('fs-lang')||'en';}catch(e){el.dataset.theme='light';el.lang='en';}})();`}
+					dangerouslySetInnerHTML={`(function(){var el=document.documentElement;try{el.dataset.theme=localStorage.getItem('fs-theme')||'light';el.lang=localStorage.getItem('fs-lang')||'en';if(el.dataset.theme==='dark')document.querySelector('meta[name=theme-color]').content='#0b0e14';}catch(e){el.dataset.theme='light';el.lang='en';}})();`}
 				/>
 				<link rel="preconnect" href="https://fonts.googleapis.com" />
 				<link
@@ -43,25 +44,29 @@ export default component$(() => {
 						href={`${import.meta.env.BASE_URL}manifest.json`}
 					/>
 				)}
-				<QwikPartytown forward={["gtag", "dataLayer.push"]} />
+				{googleAnalyticsId && (
+					<>
+						<QwikPartytown forward={["gtag", "dataLayer.push"]} />
 
-				<script
-					async
-					type="text/partytown"
-					src={`https://www.googletagmanager.com/gtag/js?id=${googleAnalyticsId}`}
-				/>
-				<script
-					type="text/partytown"
-					// biome-ignore lint/security/noDangerouslySetInnerHtml: <explanation>
-					dangerouslySetInnerHTML={`
-            window.dataLayer = window.dataLayer || [];
-            window.gtag = function() {
-              dataLayer.push(arguments);
-            }
-            gtag('js', new Date());
-            gtag('config', '${googleAnalyticsId}');
-          `}
-				/>
+						<script
+							async
+							type="text/partytown"
+							src={`https://www.googletagmanager.com/gtag/js?id=${googleAnalyticsId}`}
+						/>
+						<script
+							type="text/partytown"
+							// biome-ignore lint/security/noDangerouslySetInnerHtml: <explanation>
+							dangerouslySetInnerHTML={`
+								window.dataLayer = window.dataLayer || [];
+								window.gtag = function() {
+								  dataLayer.push(arguments);
+								}
+								gtag('js', new Date());
+								gtag('config', '${googleAnalyticsId}');
+							`}
+						/>
+					</>
+				)}
 
 				<RouterHead />
 			</head>
