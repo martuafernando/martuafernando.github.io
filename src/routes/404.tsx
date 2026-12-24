@@ -28,6 +28,6 @@ export default component$(() => {
 });
 
 export const head: DocumentHead = {
-	title: `Page not found — ${profile.name}`,
+	title: `Page not found | ${profile.name}`,
 	meta: [{ name: "robots", content: "noindex" }],
 };

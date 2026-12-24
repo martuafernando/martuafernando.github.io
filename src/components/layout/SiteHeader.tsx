@@ -55,8 +55,8 @@ export const SiteHeader = component$(() => {
 		}),
 	);
 
-	// Narrow screens drop name parts from the end (see `.brand-*`).
-	const [first, middle, surname] = profile.name.split(" ");
+	// The narrowest screens show the first name only (see `.brand-surname`).
+	const [first, ...rest] = profile.name.split(" ");
 	const to = (hash: string) => (isHome ? hash : `/${hash}`);
 
 	return (
@@ -65,12 +65,11 @@ export const SiteHeader = component$(() => {
 				<a
 					class="brand"
 					href={isHome ? "#top" : "/"}
-					aria-label={`${profile.name} — ${t(ui.home, lang.value)}`}
+					aria-label={`${profile.name}, ${t(ui.home, lang.value)}`}
 				>
 					<span>
 						{first}
-						<span class="brand-middle"> {middle}</span>
-						<span class="brand-surname"> {surname}</span>
+						<span class="brand-surname"> {rest.join(" ")}</span>
 					</span>
 				</a>
 				<nav

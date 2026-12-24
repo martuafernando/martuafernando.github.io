@@ -1629,15 +1629,7 @@ body.menu-open .menu-btn span:nth-child(3) {
 	}
 }
 
-.brand-middle {
-	display: none;
-}
 @media (min-width: 360px) {
-	.brand-middle {
-		display: inline;
-	}
-}
-@media (min-width: 480px) {
 	.brand-surname {
 		display: inline;
 	}

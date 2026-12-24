@@ -45,7 +45,7 @@ All content is typed TypeScript, not MDX. Keep it as literal entries; components
 
 ### i18n
 
-`src/i18n/index.ts` defines `Localized<T>` (`{ en, id }`), `t(value, lang)`, the shared `ui` strings, and `LangContext` (provided in `layout.tsx`, persisted in `localStorage` as `fs-lang`). **Every user-facing string needs both `en` and `id`**; the Indonesian copy is formal but friendly ("saya", "Hubungi saya", "Mari"), never slang. Image `alt` text, dates and roles are localised too.
+`src/i18n/index.ts` defines `Localized<T>` (`{ en, id }`), `t(value, lang)`, the shared `ui` strings, and `LangContext` (provided in `layout.tsx`, persisted in `localStorage` as `fs-lang`). **Every user-facing string needs both `en` and `id`**; the Indonesian copy is polite but conversational ("saya", "Anda", "Hubungi saya"), never slang. Write both languages the way a person talks: short plain sentences, no em dashes, no slogans. Image `alt` text, dates and roles are localised too.
 
 ### Styling
 

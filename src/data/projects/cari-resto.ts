@@ -10,12 +10,12 @@ export const cariResto: Project = {
 	},
 	year: "2023",
 	summary: {
-		en: "A restaurant catalogue Progressive Web App in plain JavaScript: browse restaurants from a public API, read their details and reviews, and save favourites on your device.",
-		id: "Progressive Web App katalog restoran dengan JavaScript murni: jelajahi restoran dari API publik, baca detail dan ulasannya, lalu simpan favorit di perangkat Anda.",
+		en: "A restaurant catalogue you can install on your phone. Browse restaurants, read reviews and save your favourites. Written in plain JavaScript.",
+		id: "Katalog restoran yang bisa dipasang di ponsel. Lihat daftar restoran, baca ulasan, dan simpan favorit Anda. Ditulis dengan JavaScript biasa.",
 	},
 	cardSummary: {
-		en: "Installable restaurant catalogue with offline caching and saved favourites.",
-		id: "Katalog restoran yang dapat diinstal, dengan cache offline dan daftar favorit.",
+		en: "An installable restaurant catalogue with saved favourites.",
+		id: "Katalog restoran yang bisa dipasang, lengkap dengan daftar favorit.",
 	},
 	tags: ["JavaScript", "PWA", "IndexedDB"],
 	cover: {
@@ -98,10 +98,10 @@ export const cariResto: Project = {
 			heading: { en: "Why it needed building", id: "Latar belakang" },
 			paragraphs: {
 				en: [
-					"This was a Dicoding course submission: build a restaurant catalogue that works as a Progressive Web App and is covered by automated tests.",
+					"I made this for a Dicoding course. The task was a restaurant catalogue that works as a Progressive Web App and has automated tests.",
 				],
 				id: [
-					"Proyek ini adalah tugas kelas Dicoding: membangun katalog restoran yang berjalan sebagai Progressive Web App dan diuji secara otomatis.",
+					"Ini tugas dari kelas Dicoding: membuat katalog restoran berbentuk Progressive Web App yang punya pengujian otomatis.",
 				],
 			},
 		},
@@ -110,10 +110,10 @@ export const cariResto: Project = {
 			heading: { en: "What I contributed", id: "Yang dikerjakan" },
 			paragraphs: {
 				en: [
-					"I designed the interface and built it on my own with HTML, CSS and JavaScript, using Web Components instead of a UI framework and webpack for the build.",
+					"I designed and built it myself with HTML, CSS and JavaScript. I used Web Components instead of a UI framework, and webpack to bundle it.",
 				],
 				id: [
-					"Saya merancang tampilan dan membangunnya sendiri dengan HTML, CSS, dan JavaScript, memakai Web Components alih-alih framework UI, serta webpack untuk build.",
+					"Saya mendesain dan membuatnya sendiri dengan HTML, CSS, dan JavaScript. Saya memakai Web Components, bukan framework UI, dan webpack untuk bundling.",
 				],
 			},
 		},
@@ -122,16 +122,16 @@ export const cariResto: Project = {
 			heading: { en: "What I built", id: "Yang dibangun" },
 			checks: {
 				en: [
-					"A Progressive Web App that is installable and caches its assets for offline use.",
-					"Favourite restaurants saved in the browser with IndexedDB.",
-					"Lazy-loaded images and a layout that adapts from phone to desktop.",
-					"Unit, integration and end-to-end tests around the favourites flow.",
+					"It can be installed, and caches its files for offline use.",
+					"Favourites are saved in the browser with IndexedDB.",
+					"Images load as you scroll, and the layout works on phones and desktops.",
+					"Unit, integration and end-to-end tests for the favourites feature.",
 				],
 				id: [
-					"Progressive Web App yang dapat diinstal dan menyimpan aset dalam cache untuk penggunaan offline.",
-					"Restoran favorit disimpan di browser dengan IndexedDB.",
-					"Gambar dimuat secara lazy dan layout menyesuaikan dari ponsel hingga desktop.",
-					"Unit, integration, dan end-to-end test untuk alur favorit.",
+					"Bisa dipasang, dan file-nya disimpan di cache untuk dipakai offline.",
+					"Daftar favorit disimpan di browser dengan IndexedDB.",
+					"Gambar dimuat saat dibutuhkan, dan tampilannya pas di ponsel maupun desktop.",
+					"Unit, integration, dan end-to-end test untuk fitur favorit.",
 				],
 			},
 		},
@@ -148,10 +148,10 @@ export const cariResto: Project = {
 			],
 			paragraphs: {
 				en: [
-					"Building without a UI framework made the browser platform concrete: components, caching, storage and testing are all things you have to wire up yourself.",
+					"Without a framework I had to set up components, caching, storage and tests myself, which taught me how the browser handles each of them.",
 				],
 				id: [
-					"Membangun tanpa framework UI membuat platform browser terasa nyata: komponen, cache, penyimpanan, dan pengujian harus dirangkai sendiri.",
+					"Tanpa framework, saya harus menyiapkan sendiri komponen, cache, penyimpanan, dan pengujian. Dari situ saya jadi paham cara kerja browser.",
 				],
 			},
 		},

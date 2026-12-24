@@ -1,6 +1,6 @@
 {
   "name": "martuafernando.github.io",
-  "description": "Personal portfolio of Martua Fernando Sibarani, built with Qwik City",
+  "description": "Personal portfolio of Martua Fernando, built with Qwik City",
   "engines": {
     "node": "^18.17.0 || ^20.3.0 || >=21.0.0"
   },

@@ -2,7 +2,7 @@ import type { Project } from "~/domain/project";
 
 export const buncisPertaminaKontinental: Project = {
 	slug: "buncis-pertamina-kontinental",
-	title: "BUNCIS — Pertamina Kontinental",
+	title: "BUNCIS for Pertamina",
 	detailTitle: "BUNCIS",
 	eyebrow: {
 		en: "Student team project · 2023",
@@ -10,12 +10,12 @@ export const buncisPertaminaKontinental: Project = {
 	},
 	year: "2023",
 	summary: {
-		en: "BUNCIS 2.0, a Bunker Calculation & Identification System built by a four-student team for PT Pertamina Trans Kontinental's Surabaya port. I worked on the Odoo back end.",
-		id: "BUNCIS 2.0, Bunker Calculation & Identification System yang dibangun tim empat mahasiswa untuk PT Pertamina Trans Kontinental di Pelabuhan Surabaya. Saya mengerjakan back end di Odoo.",
+		en: "BUNCIS 2.0 calculates bunker fuel for PT Pertamina Trans Kontinental's Surabaya port. Four students built it, and I handled the back end in Odoo.",
+		id: "BUNCIS 2.0 menghitung bahan bakar bunker untuk PT Pertamina Trans Kontinental di Pelabuhan Surabaya. Kami mengerjakannya berempat, dan saya memegang back end di Odoo.",
 	},
 	cardSummary: {
-		en: "Student team project: automated fuel calculations for a Pertamina subsidiary. I built the back end.",
-		id: "Proyek tim mahasiswa: otomatisasi hitungan bahan bakar untuk anak usaha Pertamina. Saya membangun back end-nya.",
+		en: "Fuel calculations for a Pertamina subsidiary. A student team project where I did the back end.",
+		id: "Hitungan bahan bakar untuk anak usaha Pertamina. Proyek tim mahasiswa, saya di bagian back end.",
 	},
 	tags: ["Python", "Odoo", "PostgreSQL", "REST API"],
 	cover: {
@@ -54,22 +54,22 @@ export const buncisPertaminaKontinental: Project = {
 			heading: { en: "Why it needed building", id: "Latar belakang" },
 			paragraphs: {
 				en: [
-					"PT Pertamina Trans Kontinental's Surabaya port needed Remain-On-Board (ROB) bunker fuel figures for its light vessels. Calculating them by hand was slow and error-prone.",
+					"The Surabaya port needed to know how much bunker fuel remained on board (ROB) its light vessels. Working it out by hand took a while and mistakes crept in.",
 				],
 				id: [
-					"Pelabuhan Surabaya PT Pertamina Trans Kontinental membutuhkan angka bahan bakar bunker Remain-On-Board (ROB) untuk kapal-kapal ringannya. Perhitungan manual berjalan lambat dan rawan salah.",
+					"Pelabuhan Surabaya perlu tahu sisa bahan bakar bunker di kapal (Remain-On-Board, ROB). Kalau dihitung manual, prosesnya lama dan gampang salah.",
 				],
 			},
 		},
 		{
 			segLabel: { en: "My role", id: "Peran" },
-			heading: { en: "What I owned", id: "Tanggung jawab saya" },
+			heading: { en: "What I did", id: "Bagian saya" },
 			paragraphs: {
 				en: [
-					"In a team of four students I was the back-end developer. I implemented the ROB calculation on Odoo and Python, wrote the RESTful APIs behind the Android app that my teammates built, and deployed the system.",
+					"I was the back-end developer on a team of four. I wrote the ROB calculation in Python on Odoo, built the APIs for the Android app my teammates made, and deployed the system.",
 				],
 				id: [
-					"Dalam tim beranggotakan empat mahasiswa, saya berperan sebagai pengembang back end. Saya mengimplementasikan perhitungan ROB di Odoo dan Python, menulis RESTful API untuk aplikasi Android yang dibangun rekan setim, dan melakukan deployment sistem.",
+					"Di tim berisi empat orang, saya mengerjakan back end. Saya menulis perhitungan ROB dengan Python di Odoo, membuat API untuk aplikasi Android buatan teman setim, lalu men-deploy sistemnya.",
 				],
 			},
 		},
@@ -78,22 +78,22 @@ export const buncisPertaminaKontinental: Project = {
 			heading: { en: "What I built", id: "Yang dibangun" },
 			checks: {
 				en: [
-					"Automated Remain-On-Board (ROB) calculation logic.",
-					"RESTful APIs on Odoo serving the Android app.",
-					"A web application for bunker calculation and identification.",
-					"Back end and web app deployed to a VPS.",
+					"The automatic ROB calculation.",
+					"REST APIs on Odoo for the Android app.",
+					"A web app for the same calculations.",
+					"Deployment of the back end and web app to a VPS.",
 				],
 				id: [
-					"Logika perhitungan Remain-On-Board (ROB) otomatis.",
-					"RESTful API di Odoo untuk aplikasi Android.",
-					"Aplikasi web untuk perhitungan dan identifikasi bunker.",
-					"Back end dan aplikasi web di-deploy ke VPS.",
+					"Perhitungan ROB otomatis.",
+					"REST API di Odoo untuk aplikasi Android.",
+					"Aplikasi web untuk perhitungan yang sama.",
+					"Deployment back end dan aplikasi web ke VPS.",
 				],
 			},
 		},
 		{
 			segLabel: { en: "Outcome", id: "Hasil" },
-			heading: { en: "Impact", id: "Dampak" },
+			heading: { en: "How it turned out", id: "Hasilnya" },
 			impact: [
 				{
 					value: "2",
@@ -107,10 +107,10 @@ export const buncisPertaminaKontinental: Project = {
 			],
 			paragraphs: {
 				en: [
-					"Calculations that took several minutes by hand now run instantly, and the system's results matched the manual calculations.",
+					"A calculation that took several minutes by hand now takes a moment, and the results matched the manual ones.",
 				],
 				id: [
-					"Perhitungan yang sebelumnya memakan beberapa menit secara manual kini selesai seketika, dan hasil sistem sesuai dengan perhitungan manual.",
+					"Hitungan yang tadinya butuh beberapa menit sekarang selesai dalam sekejap, dan hasilnya sama dengan hitungan manual.",
 				],
 			},
 		},

@@ -24,10 +24,10 @@ export const timeline: TimelineNode[] = [
 		],
 		points: {
 			en: [
-				"Introduced Superset as a data visualisation tool and built custom plugins to integrate it with data pipelines.",
+				"Brought in Superset for data visualisation and wrote plugins to connect it to our data pipelines.",
 			],
 			id: [
-				"Memprakarsai Superset sebagai alat visualisasi data dan membangun plugin custom untuk menghubungkannya dengan data pipeline.",
+				"Mengusulkan Superset untuk visualisasi data dan membuat plugin agar terhubung ke data pipeline.",
 			],
 		},
 	},
@@ -70,14 +70,14 @@ export const timeline: TimelineNode[] = [
 		],
 		points: {
 			en: [
-				"Built and integrated features across a FHIR/HL7 medical-records platform using TypeScript, Python, Kotlin, and Odoo.",
-				"Reviewed pull requests and wrote test cases to safeguard code quality before deployment.",
-				"Diagnosed and resolved bugs that improved overall system reliability.",
+				"Built features for a FHIR/HL7 medical records platform in TypeScript, Python, Kotlin and Odoo.",
+				"Reviewed pull requests and wrote test cases before releases.",
+				"Tracked down and fixed bugs to make the system more stable.",
 			],
 			id: [
-				"Membangun dan mengintegrasikan fitur di platform rekam medis FHIR/HL7 dengan TypeScript, Python, Kotlin, dan Odoo.",
-				"Meninjau pull request dan menulis test case untuk menjaga kualitas kode sebelum deployment.",
-				"Menganalisis dan memperbaiki bug sehingga sistem menjadi lebih andal.",
+				"Membuat fitur untuk platform rekam medis FHIR/HL7 dengan TypeScript, Python, Kotlin, dan Odoo.",
+				"Me-review pull request dan menulis test case sebelum rilis.",
+				"Mencari dan memperbaiki bug agar sistem lebih stabil.",
 			],
 		},
 	},
@@ -102,12 +102,12 @@ export const timeline: TimelineNode[] = [
 		],
 		points: {
 			en: [
-				"Authored practicum modules and taught core CS material to undergraduate students.",
-				"Collaborated with the teaching team to deliver consistent, effective lab sessions.",
+				"Wrote lab modules and taught computer science basics to undergraduates.",
+				"Worked with the other assistants to run the lab sessions.",
 			],
 			id: [
-				"Menyusun modul praktikum dan mengajarkan materi inti ilmu komputer kepada mahasiswa S1.",
-				"Bekerja sama dengan tim pengajar agar sesi laboratorium berjalan konsisten dan efektif.",
+				"Menyusun modul praktikum dan mengajar dasar ilmu komputer untuk mahasiswa S1.",
+				"Bekerja bersama asisten lain untuk menjalankan sesi praktikum.",
 			],
 		},
 	},
@@ -121,12 +121,12 @@ export const timeline: TimelineNode[] = [
 		},
 		points: {
 			en: [
-				"Redesigned UI components in Figma to improve usability and visual consistency.",
-				"Shaped flows for new features and iterated through design-review feedback.",
+				"Redesigned UI components in Figma so they were easier to use and more consistent.",
+				"Designed flows for new features and revised them after design reviews.",
 			],
 			id: [
-				"Mendesain ulang komponen UI di Figma agar lebih mudah digunakan dan konsisten secara visual.",
-				"Merancang alur fitur baru dan menyempurnakannya berdasarkan masukan dari tinjauan desain.",
+				"Mendesain ulang komponen UI di Figma agar lebih mudah dipakai dan konsisten.",
+				"Merancang alur fitur baru dan merevisinya setelah design review.",
 			],
 		},
 	},

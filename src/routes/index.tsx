@@ -14,10 +14,10 @@ export default component$(() => {
 	);
 });
 
-const description = `${profile.name} — data engineer building data pipelines and enterprise systems, with a background in healthcare software.`;
+const description = `${profile.name} is a data engineer working on data pipelines and enterprise systems, previously in healthcare software.`;
 
 export const head: DocumentHead = {
-	title: `${profile.name} — Data Engineer`,
+	title: `${profile.name} | Data Engineer`,
 	meta: [{ name: "description", content: description }],
 	scripts: [
 		{

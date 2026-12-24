@@ -7,12 +7,12 @@ export const catatUang: Project = {
 	eyebrow: { en: "Personal · 2026", id: "Proyek pribadi · 2026" },
 	year: "2026",
 	summary: {
-		en: "An offline Android money tracker built with Flutter. It imports bank PDF statements on the device, encrypts its database with SQLCipher, and never asks for internet access.",
-		id: "Aplikasi pencatat keuangan Android yang bekerja offline, dibangun dengan Flutter. Mutasi bank dalam PDF diimpor langsung di perangkat, basis datanya dienkripsi dengan SQLCipher, dan aplikasi tidak pernah meminta akses internet.",
+		en: "A money tracker for Android that works offline. It reads your bank's PDF statements on the phone, keeps the data encrypted, and doesn't ask for internet access.",
+		id: "Aplikasi pencatat keuangan Android yang bisa dipakai tanpa internet. Mutasi bank berbentuk PDF dibaca langsung di ponsel, datanya dienkripsi, dan aplikasi tidak meminta akses internet.",
 	},
 	cardSummary: {
-		en: "Offline money tracker with on-device PDF import and an encrypted database.",
-		id: "Pencatat keuangan offline dengan impor PDF di perangkat dan basis data terenkripsi.",
+		en: "An offline money tracker that can read your bank statements.",
+		id: "Pencatat keuangan offline yang bisa membaca mutasi bank.",
 	},
 	tags: ["Flutter", "Dart", "SQLCipher"],
 	cover: {
@@ -86,10 +86,10 @@ export const catatUang: Project = {
 			heading: { en: "Why it needed building", id: "Latar belakang" },
 			paragraphs: {
 				en: [
-					"Typing every transaction by hand is why most expense tracking stops after a week. The data already exists in bank and e-wallet statements, but those are not something to upload to a stranger's server.",
+					"Typing in every transaction gets old fast, and many people stop after a week. Banks and e-wallets already have that data in their statements, but I wouldn't upload those to someone else's server.",
 				],
 				id: [
-					"Mengetik setiap transaksi secara manual membuat pencatatan keuangan sering berhenti setelah seminggu. Datanya sebenarnya sudah ada di mutasi bank dan dompet digital, tetapi mutasi tidak layak diunggah ke server pihak lain.",
+					"Mencatat transaksi satu per satu cepat membosankan, dan banyak orang berhenti setelah seminggu. Padahal datanya sudah ada di mutasi bank dan e-wallet. Hanya saja, saya tidak mau mengunggah mutasi ke server orang lain.",
 				],
 			},
 		},
@@ -98,22 +98,25 @@ export const catatUang: Project = {
 			heading: { en: "What I built", id: "Yang dibangun" },
 			checks: {
 				en: [
-					"PDF statement import for supported Indonesian banks and wallets, including password-protected files.",
-					"A review step that flags possible duplicates and picks categories from keywords.",
-					"A SQLCipher-encrypted database, with no internet permission in the release build.",
-					"Monthly budgets, recurring transactions, statistics, and search.",
+					"Imports PDF statements from several Indonesian banks and e-wallets, including password-protected ones.",
+					"You check the results before saving. Possible duplicates are flagged and categories are filled in from keywords.",
+					"The database is encrypted with SQLCipher, and the released app has no internet permission.",
+					"Monthly budgets, recurring transactions, statistics and search.",
 				],
 				id: [
-					"Impor mutasi PDF dari bank dan dompet digital Indonesia yang didukung, termasuk berkas berkata sandi.",
-					"Tahap tinjauan yang menandai kemungkinan duplikat dan memilih kategori berdasarkan kata kunci.",
-					"Basis data terenkripsi SQLCipher, tanpa izin akses internet pada versi rilis.",
-					"Anggaran bulanan, transaksi berulang, statistik, dan pencarian.",
+					"Impor mutasi PDF dari beberapa bank dan e-wallet Indonesia, termasuk file yang dikunci password.",
+					"Hasilnya bisa dicek sebelum disimpan. Transaksi yang mungkin ganda ditandai, dan kategori terisi dari kata kunci.",
+					"Database dienkripsi dengan SQLCipher, dan versi rilisnya tidak punya izin internet.",
+					"Ada juga anggaran bulanan, transaksi berulang, statistik, dan pencarian.",
 				],
 			},
 		},
 		{
 			segLabel: { en: "Outcome", id: "Hasil" },
-			heading: { en: "Privacy by construction", id: "Privasi sejak rancangan" },
+			heading: {
+				en: "Your data stays with you",
+				id: "Data tetap di tangan Anda",
+			},
 			impact: [
 				{
 					value: "0",
@@ -130,10 +133,10 @@ export const catatUang: Project = {
 			],
 			paragraphs: {
 				en: [
-					"Because the app cannot open a network connection, privacy does not depend on trusting a policy: the operating system enforces it.",
+					"The app can't connect to the internet, and Android itself enforces that. You don't have to take my word for it.",
 				],
 				id: [
-					"Karena aplikasi tidak dapat membuka koneksi jaringan, privasi tidak bergantung pada kepercayaan terhadap sebuah kebijakan: sistem operasi yang menegakkannya.",
+					"Aplikasi ini tidak bisa terhubung ke internet, dan Android sendiri yang membatasinya. Jadi Anda tidak perlu sekadar percaya pada saya.",
 				],
 			},
 		},

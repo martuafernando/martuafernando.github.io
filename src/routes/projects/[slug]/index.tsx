@@ -49,8 +49,8 @@ export const head: DocumentHead = ({ resolveValue }) => {
 	const project = data?.project;
 	return {
 		title: project
-			? `${project.detailTitle} — ${profile.name}`
-			: `Project — ${profile.name}`,
+			? `${project.detailTitle} | ${profile.name}`
+			: `Project | ${profile.name}`,
 		meta: [
 			{
 				name: "description",

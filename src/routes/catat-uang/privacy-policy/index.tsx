@@ -100,12 +100,12 @@ export default component$(() => {
 });
 
 export const head: DocumentHead = {
-	title: `Privacy Policy — ${doc.app}`,
+	title: `Privacy Policy | ${doc.app}`,
 	meta: [
 		{
 			name: "description",
 			content:
-				"Privacy policy for catat_uang, an offline personal finance app. All data stays on your device — no account, no server, no analytics, and no internet permission.",
+				"Privacy policy for catat_uang, an offline personal finance app. All data stays on your device: no account, no server, no analytics, and no internet permission.",
 		},
 		{ name: "robots", content: "index, follow" },
 	],
