@@ -10,6 +10,7 @@ import {
 	getProjectBySlug,
 	getProjects,
 } from "~/data/projects";
+import { profile } from "~/data/site";
 import { t } from "~/i18n";
 
 export const useProject = routeLoader$(({ params, status }) => {
@@ -48,14 +49,14 @@ export const head: DocumentHead = ({ resolveValue }) => {
 	const project = data?.project;
 	return {
 		title: project
-			? `${project.detailTitle} — Martua Fernando`
-			: "Project — Martua Fernando",
+			? `${project.detailTitle} — ${profile.name}`
+			: `Project — ${profile.name}`,
 		meta: [
 			{
 				name: "description",
 				content: project
 					? t(project.summary, "en")
-					: "Project case study by Martua Fernando.",
+					: `Project case study by ${profile.name}.`,
 			},
 		],
 	};

@@ -55,7 +55,10 @@ export const catatUangPrivacy: PolicyDocument = {
 		},
 		{
 			label: { en: "Developer", id: "Pengembang" },
-			value: { en: "Martua Fernando", id: "Martua Fernando" },
+			value: {
+				en: "Martua Fernando Sibarani",
+				id: "Martua Fernando Sibarani",
+			},
 		},
 	],
 

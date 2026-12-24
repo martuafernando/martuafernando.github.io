@@ -1,9 +1,15 @@
-import { $, component$, useOnWindow, useSignal } from "@builder.io/qwik";
+import {
+	$,
+	component$,
+	useOnDocument,
+	useOnWindow,
+	useSignal,
+} from "@builder.io/qwik";
 import { useLocation } from "@builder.io/qwik-city";
 import { LangToggle } from "./LangToggle";
 import { ThemeToggle } from "./ThemeToggle";
 import { navLinks, profile } from "~/data/site";
-import { t, useLang } from "~/i18n";
+import { t, ui, useLang } from "~/i18n";
 
 /**
  * Fixed site header: brand, anchor nav, theme toggle, and mobile menu.
@@ -32,8 +38,25 @@ export const SiteHeader = component$(() => {
 	const toggleMenu = $(() => {
 		menuOpen.value = !menuOpen.value;
 		document.body.classList.toggle("menu-open", menuOpen.value);
+		if (menuOpen.value) {
+			// Next frame: the menu has to be visible before it can take focus.
+			requestAnimationFrame(() =>
+				document.querySelector<HTMLAnchorElement>("#primary-nav a")?.focus(),
+			);
+		}
 	});
 
+	useOnDocument(
+		"keydown",
+		$((event: KeyboardEvent) => {
+			if (event.key !== "Escape" || !menuOpen.value) return;
+			closeMenu();
+			document.querySelector<HTMLButtonElement>(".menu-btn")?.focus();
+		}),
+	);
+
+	// Narrow screens drop name parts from the end (see `.brand-*`).
+	const [first, middle, surname] = profile.name.split(" ");
 	const to = (hash: string) => (isHome ? hash : `/${hash}`);
 
 	return (
@@ -42,17 +65,19 @@ export const SiteHeader = component$(() => {
 				<a
 					class="brand"
 					href={isHome ? "#top" : "/"}
-					aria-label={`${profile.name} — home`}
+					aria-label={`${profile.name} — ${t(ui.home, lang.value)}`}
 				>
 					<span>
-						{profile.name.split(" ")[0]}
-						<span class="brand-surname">
-							{" "}
-							{profile.name.split(" ").slice(1).join(" ")}
-						</span>
+						{first}
+						<span class="brand-middle"> {middle}</span>
+						<span class="brand-surname"> {surname}</span>
 					</span>
 				</a>
-				<nav class="nav-links" aria-label="Primary">
+				<nav
+					id="primary-nav"
+					class="nav-links"
+					aria-label={t(ui.primaryNav, lang.value)}
+				>
 					{navLinks.map((l) => (
 						<a key={l.href} href={to(l.href)} onClick$={closeMenu}>
 							{t(l.label, lang.value)}
@@ -65,7 +90,11 @@ export const SiteHeader = component$(() => {
 					<button
 						class="menu-btn"
 						type="button"
-						aria-label="Menu"
+						aria-label={t(
+							menuOpen.value ? ui.closeMenu : ui.openMenu,
+							lang.value,
+						)}
+						aria-controls="primary-nav"
 						aria-expanded={menuOpen.value}
 						onClick$={toggleMenu}
 					>

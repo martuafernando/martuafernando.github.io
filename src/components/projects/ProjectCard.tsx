@@ -1,6 +1,6 @@
 import { component$ } from "@builder.io/qwik";
 import { Link } from "@builder.io/qwik-city";
-import { ArrowUpRight } from "../ui/icons";
+import { ArrowRight } from "../ui/icons";
 import { ProjectMedia } from "./ProjectMedia";
 import { Tag } from "../ui/Tag";
 import type { Project } from "~/domain/project";
@@ -19,7 +19,6 @@ export const ProjectCard = component$<ProjectCardProps>(
 				href={`/projects/${project.slug}/`}
 				class="pcard reveal"
 				style={`--d:${index * 80}ms`}
-				aria-label={`${project.title} case study`}
 			>
 				<div class="pcard-media">
 					<ProjectMedia project={project} />
@@ -28,7 +27,7 @@ export const ProjectCard = component$<ProjectCardProps>(
 					<span class="year">{project.year}</span>
 					<h3>
 						{project.title}
-						<ArrowUpRight />
+						<ArrowRight />
 					</h3>
 					<p class="summary">
 						{t(project.cardSummary ?? project.summary, lang.value)}

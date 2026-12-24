@@ -4,95 +4,90 @@ export const buncisPertaminaKontinental: Project = {
 	slug: "buncis-pertamina-kontinental",
 	title: "BUNCIS — Pertamina Kontinental",
 	detailTitle: "BUNCIS",
-	eyebrow: "Freelance · 2023",
+	eyebrow: {
+		en: "Student team project · 2023",
+		id: "Proyek tim mahasiswa · 2023",
+	},
 	year: "2023",
 	summary: {
-		en: "A Bunker Calculation & Identification System for PT Pertamina Trans Kontinental — automating Remain-On-Board fuel calculations on Odoo.",
-		id: "Sistem Perhitungan Bunker untuk PT Pertamina Trans Kontinental — mengotomatiskan hitungan bahan bakar Remain-On-Board di Odoo.",
+		en: "BUNCIS 2.0, a Bunker Calculation & Identification System built by a four-student team for PT Pertamina Trans Kontinental's Surabaya port. I worked on the Odoo back end.",
+		id: "BUNCIS 2.0, Bunker Calculation & Identification System yang dibangun tim empat mahasiswa untuk PT Pertamina Trans Kontinental di Pelabuhan Surabaya. Saya mengerjakan back end di Odoo.",
 	},
 	cardSummary: {
-		en: "Automated fuel calculations for a Pertamina subsidiary — minutes of manual work, now instant.",
-		id: "Hitung bahan bakar otomatis buat anak usaha Pertamina — yang dulu butuh beberapa menit, sekarang langsung jadi.",
+		en: "Student team project: automated fuel calculations for a Pertamina subsidiary. I built the back end.",
+		id: "Proyek tim mahasiswa: otomatisasi hitungan bahan bakar untuk anak usaha Pertamina. Saya membangun back end-nya.",
 	},
 	tags: ["Python", "Odoo", "PostgreSQL", "REST API"],
 	cover: {
 		src: "/images/projects/buncis-pertamina-kontinental/cover.webp",
-		alt: "BUNCIS web app on a laptop and Android app on a phone",
+		alt: {
+			en: "Illustration of a ship's fuel tank connected to a phone and a web dashboard",
+			id: "Ilustrasi tangki bahan bakar kapal yang terhubung ke ponsel dan dasbor web",
+		},
 		width: 1600,
 		height: 1000,
 	},
-	gallery: [
-		{
-			src: "/images/projects/buncis-pertamina-kontinental/surat-keterangan-project-buncis.webp",
-			alt: "Surat Keterangan project BUNCIS from Pertamina Trans Kontinental",
-			width: 620,
-			height: 802,
-		},
-	],
-	role: "Back End Developer",
+	role: { en: "Back End Developer", id: "Pengembang Back End" },
 	engagement: {
-		en: "Freelance · Aug–Nov 2023 (~4 months)",
-		id: "Freelance · Agu–Nov 2023 (±4 bulan)",
+		en: "Student team of four · Aug–Nov 2023",
+		id: "Tim empat mahasiswa · Agu–Nov 2023",
 	},
 	stack: ["Python", "Odoo", "PostgreSQL", "REST API", "QWeb"],
 	delivered: {
 		en: [
-			"RESTful APIs for Android",
-			"Bunker calculation web app",
 			"ROB calculation logic",
+			"RESTful APIs for the Android app",
+			"Bunker calculation web app",
 			"VPS deployment",
 		],
 		id: [
-			"RESTful API buat aplikasi Android",
-			"Aplikasi web hitung bunker",
-			"Logika hitung ROB",
-			"Deploy ke VPS",
+			"Logika perhitungan ROB",
+			"RESTful API untuk aplikasi Android",
+			"Aplikasi web perhitungan bunker",
+			"Deployment ke VPS",
 		],
 	},
-	links: { source: "https://github.com/martuafernando" },
+	links: {},
 	caseStudy: [
 		{
-			segLabel: { en: "The problem", id: "Masalahnya" },
-			heading: { en: "Why it needed building", id: "Latar Belakang" },
+			segLabel: { en: "The problem", id: "Masalah" },
+			heading: { en: "Why it needed building", id: "Latar belakang" },
 			paragraphs: {
 				en: [
-					"PT Pertamina Trans Kontinental's Surabaya port needed Remain-On-Board (ROB) bunker fuel figures calculated and reconciled reliably — work that was slow and error-prone by hand. They needed one system, built on their Odoo stack, to automate the calculation and make it faster and more dependable than the manual method.",
+					"PT Pertamina Trans Kontinental's Surabaya port needed Remain-On-Board (ROB) bunker fuel figures for its light vessels. Calculating them by hand was slow and error-prone.",
 				],
 				id: [
-					"PT Pertamina Trans Kontinental butuh cara yang andal buat menghitung bahan bakar bunker Remain-On-Board (ROB). Kalau dihitung manual, prosesnya lama dan gampang salah. Jadi mereka butuh sistem yang mengotomatiskan hitungan ini — lebih cepat dan lebih bisa dipercaya daripada cara manual yang ribet.",
+					"Pelabuhan Surabaya PT Pertamina Trans Kontinental membutuhkan angka bahan bakar bunker Remain-On-Board (ROB) untuk kapal-kapal ringannya. Perhitungan manual berjalan lambat dan rawan salah.",
 				],
 			},
 		},
 		{
 			segLabel: { en: "My role", id: "Peran" },
-			heading: {
-				en: "What I contributed",
-				id: "Yang dikerjakan",
-			},
+			heading: { en: "What I owned", id: "Tanggung jawab saya" },
 			paragraphs: {
 				en: [
-					"As a freelance Back End Developer I built the system on Odoo and Python: initiating and implementing the business automation that drives the Remain-On-Board (ROB) calculation, plus the RESTful APIs behind the Android client. The goal was to replace a slow, error-prone manual process with something faster and more reliable — operations software where a wrong number costs more than a missing feature.",
+					"In a team of four students I was the back-end developer. I implemented the ROB calculation on Odoo and Python, wrote the RESTful APIs behind the Android app that my teammates built, and deployed the system.",
 				],
 				id: [
-					"Sebagai Back End Developer, merancang dan membangun sistem dengan Odoo dan Python untuk mengotomatiskan proses bisnis yang menghitung Remain-On-Board (ROB), plus membuat RESTful API untuk aplikasi Android. Tujuannya: mengganti proses manual yang lambat dan rawan salah dengan sistem yang lebih cepat, andal, dan bisa diakses dari banyak lokasi sekaligus.",
+					"Dalam tim beranggotakan empat mahasiswa, saya berperan sebagai pengembang back end. Saya mengimplementasikan perhitungan ROB di Odoo dan Python, menulis RESTful API untuk aplikasi Android yang dibangun rekan setim, dan melakukan deployment sistem.",
 				],
 			},
 		},
 		{
-			segLabel: { en: "The build", id: "Proses Pembuatan" },
+			segLabel: { en: "The build", id: "Proses pembuatan" },
 			heading: { en: "What I built", id: "Yang dibangun" },
 			checks: {
 				en: [
-					"RESTful APIs on Odoo powering the Android client.",
-					"A web application for bunker calculation and identification.",
 					"Automated Remain-On-Board (ROB) calculation logic.",
-					"Backend and web deployed to a VPS.",
+					"RESTful APIs on Odoo serving the Android app.",
+					"A web application for bunker calculation and identification.",
+					"Back end and web app deployed to a VPS.",
 				],
 				id: [
-					"RESTful API di Odoo yang jadi backend aplikasi Android.",
-					"Aplikasi web buat hitung dan identifikasi bunker.",
-					"Logika hitung Remain-On-Board (ROB) otomatis.",
-					"Backend dan web yang di-deploy ke VPS.",
+					"Logika perhitungan Remain-On-Board (ROB) otomatis.",
+					"RESTful API di Odoo untuk aplikasi Android.",
+					"Aplikasi web untuk perhitungan dan identifikasi bunker.",
+					"Back end dan aplikasi web di-deploy ke VPS.",
 				],
 			},
 		},
@@ -107,18 +102,15 @@ export const buncisPertaminaKontinental: Project = {
 						id: "platform (web + Android)",
 					},
 				},
-				{ value: "~4 mo", label: { en: "to delivery", id: "sampai rilis" } },
-				{
-					value: "VPS",
-					label: { en: "self-deployed", id: "deploy sendiri" },
-				},
+				{ value: "4", label: { en: "students", id: "mahasiswa" } },
+				{ value: "~4 mo", label: { en: "to delivery", id: "hingga rilis" } },
 			],
 			paragraphs: {
 				en: [
-					"This automation significantly speeds up ROB calculations compared to the manual method. Calculations that previously took several minutes can now be performed instantly. The calculation results from the system also produce figures that are 100% consistent with manual calculations, so the system's results can be relied upon for operations.",
+					"Calculations that took several minutes by hand now run instantly, and the system's results matched the manual calculations.",
 				],
 				id: [
-					"Otomatisasi ini bikin hitungan ROB jauh lebih cepat dibanding cara manual. Hitungan yang dulu butuh beberapa menit sekarang langsung jadi. Hasilnya juga 100% sama dengan hitungan manual, jadi angkanya aman dipakai buat operasional.",
+					"Perhitungan yang sebelumnya memakan beberapa menit secara manual kini selesai seketika, dan hasil sistem sesuai dengan perhitungan manual.",
 				],
 			},
 		},

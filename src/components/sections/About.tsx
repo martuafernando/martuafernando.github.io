@@ -13,7 +13,7 @@ export const About = component$(() => {
 					<div class="photo-frame">
 						<img
 							src={about.photo.src}
-							alt={about.photo.alt}
+							alt={t(about.photo.alt, l)}
 							width={about.photo.width}
 							height={about.photo.height}
 							loading="lazy"
@@ -50,7 +50,7 @@ export const About = component$(() => {
 						{about.focus.map((v) => (
 							<div class="value" key={v.k}>
 								<div class="vk">{v.k}</div>
-								<h4>{t(v.title, l)}</h4>
+								<h3>{t(v.title, l)}</h3>
 								<p>{t(v.body, l)}</p>
 							</div>
 						))}

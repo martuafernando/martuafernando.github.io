@@ -37,7 +37,7 @@ File-based routing under `src/routes/`:
 
 All content is typed TypeScript, not MDX. Keep it as literal entries; components should never build or derive copy.
 
-- `src/data/site.ts` — profile (email, CV path), nav, socials, hero copy and stats, the "Experience at" logo strip (`trusted`), About copy, tech stack and focus rows
+- `src/data/site.ts` — profile (name, email, CV link), nav, socials, hero copy and stats, the "Experience at" logo strip (`trusted`), About copy, tech stack and focus rows
 - `src/data/experiences.ts` — experience timeline
 - `src/data/projects/` — **one file per project**; `index.ts` lists them (that order is the display order) and exposes `getProjects`, `getProjectBySlug`, `getAdjacentProjects`
 - `src/data/catat-uang-privacy.ts` — privacy-policy content
@@ -45,7 +45,7 @@ All content is typed TypeScript, not MDX. Keep it as literal entries; components
 
 ### i18n
 
-`src/i18n/index.ts` defines `Localized<T>` (`{ en, id }`), `t(value, lang)`, the shared `ui` strings, and `LangContext` (provided in `layout.tsx`, persisted in `localStorage` as `fs-lang`). **Every user-facing string needs both `en` and `id`**; the Indonesian copy is casual ("bikin", "nggak", "Yuk").
+`src/i18n/index.ts` defines `Localized<T>` (`{ en, id }`), `t(value, lang)`, the shared `ui` strings, and `LangContext` (provided in `layout.tsx`, persisted in `localStorage` as `fs-lang`). **Every user-facing string needs both `en` and `id`**; the Indonesian copy is formal but friendly ("saya", "Hubungi saya", "Mari"), never slang. Image `alt` text, dates and roles are localised too.
 
 ### Styling
 
@@ -56,16 +56,18 @@ All content is typed TypeScript, not MDX. Keep it as literal entries; components
 
 ### Behaviour and performance
 
-- **Motion:** hero entrance, scroll reveal and nav scrollspy live in `src/hooks/useScrollEffects.ts`. Content is visible by default; the hidden start state is only applied once the hook runs, and reduced-motion is respected.
+- **Motion:** hero entrance, scroll reveal and nav scrollspy live in `src/hooks/useScrollEffects.ts`. Content is visible by default; scroll reveal only slides blocks up (it never hides them), and reduced-motion is respected.
 - **Marquee** ("Experience at") is CSS-only: four identical copies, shifted by 25% on a loop, paused on hover, static for reduced motion.
 - **Caching:** the root layout sets `cacheControl` (5s max-age, 7-day stale-while-revalidate).
 - **Partytown:** Google Analytics runs off the main thread via `src/components/partytown/`.
 
 ## Things the owner replaces
 
-- CV: overwrite `public/files/martua-fernando-cv.pdf` (path and download name are in `profile.cv`). It is currently a placeholder page.
+- CV: there is no file. The "Download CV" buttons link to `profile.cvUrl` (LinkedIn).
 - Portrait: `public/images/about/martua.jpg` (referenced by `about.photo`).
-- Logos for the hero strip: add a `logo` to an entry in `trusted` and put the file in `public/images/logos/`; entries without one render the name as text.
+- Logos for the hero strip: it is all text. To use logos, give **every** entry in `trusted` a one-colour `logo` in `public/images/logos/`.
+- Share image and app icons: `public/images/og.png` (1200×630) and `public/icons/`.
+- BUNCIS cover: an illustration; replace it with a real product screenshot when there is one.
 - New project: add `src/data/projects/<slug>.ts`, then import it and add it to the list in `src/data/projects/index.ts`.
 
 ## Environment

@@ -2,62 +2,70 @@ import type { TimelineNode } from "~/domain/experience";
 
 export const timeline: TimelineNode[] = [
 	{
-		period: "2025 — present",
-		badge: { en: "1 year +", id: "1 tahun +" },
+		period: { en: "Feb 2025 – Present", id: "Feb 2025 – Sekarang" },
 		title: { en: "Data Engineer", id: "Data Engineer" },
-		org: "Bank Negara Indonesia",
+		org: { en: "Bank Negara Indonesia", id: "Bank Negara Indonesia" },
 		current: true,
 		subRoles: [
 			{
 				role: {
-					en: "Software Engineer · Fulltime",
-					id: "Software Engineer · Karyawan Tetap",
+					en: "Data Engineer · Full-time",
+					id: "Data Engineer · Karyawan Tetap",
 				},
-				meta: "Feb 2026 - Present · Full Time",
+				meta: { en: "Feb 2026 – Present", id: "Feb 2026 – Sekarang" },
 			},
 			{
 				role: {
 					en: "Officer Development Program · Contract",
 					id: "Officer Development Program · Kontrak",
 				},
-				meta: "Feb 2025 - Feb 2026 · Contract",
+				meta: { en: "Feb 2025 – Feb 2026", id: "Feb 2025 – Feb 2026" },
 			},
 		],
 		points: {
 			en: [
-				"Initiated superset as a data visualization tool and built custom plugins to integrate it with data pipelines.",
+				"Introduced Superset as a data visualisation tool and built custom plugins to integrate it with data pipelines.",
 			],
 			id: [
-				"Memprakarsai Superset sebagai tool visualisasi data, lalu bikin plugin custom supaya terhubung ke data pipeline.",
+				"Memprakarsai Superset sebagai alat visualisasi data dan membangun plugin custom untuk menghubungkannya dengan data pipeline.",
 			],
 		},
 	},
 	{
-		period: "2022 — 2024",
+		period: { en: "Dec 2022 – Dec 2024", id: "Des 2022 – Des 2024" },
 		badge: { en: "2 years", id: "2 tahun" },
 		title: { en: "Software Engineer", id: "Software Engineer" },
-		org: "eHealth.co.id",
+		org: { en: "eHealth.co.id", id: "eHealth.co.id" },
 		subRoles: [
 			{
 				role: {
 					en: "Software Engineer · Freelance",
-					id: "Software Engineer · Freelance",
+					id: "Software Engineer · Lepas",
 				},
-				meta: "Oct 2024 - Dec 2024 · Remote",
+				meta: {
+					en: "Oct 2024 – Dec 2024 · Remote",
+					id: "Okt 2024 – Des 2024 · Jarak jauh",
+				},
 			},
 			{
 				role: {
 					en: "Software Engineer · Internship",
 					id: "Software Engineer · Magang",
 				},
-				meta: "Mar 2024 - Oct 2024 · Remote",
+				meta: {
+					en: "Mar 2024 – Oct 2024 · Remote",
+					id: "Mar 2024 – Okt 2024 · Jarak jauh",
+				},
 			},
 			{
 				role: {
 					en: "Junior Software Engineer · Internship",
 					id: "Junior Software Engineer · Magang",
 				},
-				meta: "Dec 2022 - Mar 2024 · Remote",
+				meta: {
+					en: "Dec 2022 – Mar 2024 · Remote",
+					id: "Des 2022 – Mar 2024 · Jarak jauh",
+				},
 			},
 		],
 		points: {
@@ -67,29 +75,29 @@ export const timeline: TimelineNode[] = [
 				"Diagnosed and resolved bugs that improved overall system reliability.",
 			],
 			id: [
-				"Membangun dan mengintegrasikan fitur di platform rekam medis FHIR/HL7 pakai TypeScript, Python, Kotlin, dan Odoo.",
-				"Mereview pull request dan nulis test case supaya kualitas kode terjaga sebelum deploy.",
-				"Mencari penyebab dan memperbaiki bug sehingga sistem jadi lebih stabil.",
+				"Membangun dan mengintegrasikan fitur di platform rekam medis FHIR/HL7 dengan TypeScript, Python, Kotlin, dan Odoo.",
+				"Meninjau pull request dan menulis test case untuk menjaga kualitas kode sebelum deployment.",
+				"Menganalisis dan memperbaiki bug sehingga sistem menjadi lebih andal.",
 			],
 		},
 	},
 	{
-		period: "2022 — 2023",
-		badge: { en: "1 year", id: "1 tahun" },
+		period: { en: "Aug 2022 – Dec 2023", id: "Agu 2022 – Des 2023" },
+		badge: { en: "1 yr 5 mos", id: "1 thn 5 bln" },
 		title: { en: "Practicum Assistant", id: "Asisten Praktikum" },
-		org: "Information Technology, ITS",
+		org: { en: "ITS", id: "ITS" },
 		subRoles: [
 			{
 				role: { en: "Computer Networking", id: "Jaringan Komputer" },
-				meta: "Aug 2023 - Dec 2023",
+				meta: { en: "Aug 2023 – Dec 2023", id: "Agu 2023 – Des 2023" },
 			},
 			{
 				role: { en: "Operating Systems", id: "Sistem Operasi" },
-				meta: "Feb 2023 - Jun 2023",
+				meta: { en: "Feb 2023 – Jun 2023", id: "Feb 2023 – Jun 2023" },
 			},
 			{
 				role: { en: "Data Structures", id: "Struktur Data" },
-				meta: "Aug 2022 - Dec 2022",
+				meta: { en: "Aug 2022 – Dec 2022", id: "Agu 2022 – Des 2022" },
 			},
 		],
 		points: {
@@ -98,24 +106,27 @@ export const timeline: TimelineNode[] = [
 				"Collaborated with the teaching team to deliver consistent, effective lab sessions.",
 			],
 			id: [
-				"Menyusun modul praktikum dan mengajar materi inti ilmu komputer ke mahasiswa S1.",
-				"Kerja bareng tim pengajar supaya sesi lab berjalan konsisten dan efektif.",
+				"Menyusun modul praktikum dan mengajarkan materi inti ilmu komputer kepada mahasiswa S1.",
+				"Bekerja sama dengan tim pengajar agar sesi laboratorium berjalan konsisten dan efektif.",
 			],
 		},
 	},
 	{
-		period: "2022 — 2023",
+		period: { en: "2022 – 2023", id: "2022 – 2023" },
 		badge: { en: "1 year", id: "1 tahun" },
 		title: { en: "Product Design Assistant", id: "Asisten Desain Produk" },
-		org: "Paideia Educational Solutions",
+		org: {
+			en: "Paideia Educational Solutions",
+			id: "Paideia Educational Solutions",
+		},
 		points: {
 			en: [
 				"Redesigned UI components in Figma to improve usability and visual consistency.",
 				"Shaped flows for new features and iterated through design-review feedback.",
 			],
 			id: [
-				"Mendesain ulang komponen UI di Figma biar lebih gampang dipakai dan tampilannya lebih konsisten.",
-				"Merancang alur fitur baru dan terus memperbaikinya berdasarkan masukan dari review desain.",
+				"Mendesain ulang komponen UI di Figma agar lebih mudah digunakan dan konsisten secara visual.",
+				"Merancang alur fitur baru dan menyempurnakannya berdasarkan masukan dari tinjauan desain.",
 			],
 		},
 	},

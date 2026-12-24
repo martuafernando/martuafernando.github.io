@@ -9,14 +9,11 @@ import type {
 import type { Localized } from "~/i18n";
 
 export const profile = {
-	name: "Martua Fernando",
+	name: "Martua Fernando Sibarani",
 	email: "martuafernando@proton.me",
 	location: "Indonesia",
-	/** Replace the file at this path with the real CV (keep the name, or edit it here). */
-	cv: {
-		href: "/files/martua-fernando-cv.pdf",
-		filename: "Martua-Fernando-CV.pdf",
-	},
+	/** Where the "Download CV" buttons lead: the LinkedIn profile is the CV. */
+	cvUrl: "https://www.linkedin.com/in/martuafernando",
 };
 
 export const navLinks: NavLink[] = [
@@ -34,7 +31,7 @@ export const socials: Social[] = [
 	},
 	{
 		label: "LinkedIn",
-		href: "https://linkedin.com/in/martuafernando",
+		href: "https://www.linkedin.com/in/martuafernando",
 		icon: "linkedin",
 	},
 	{
@@ -45,36 +42,20 @@ export const socials: Social[] = [
 ];
 
 /**
- * Hero credibility strip, newest first. Logos are drawn as one-colour
- * silhouettes; add a `logo` to an entry to replace its plain-text name.
+ * Hero credibility strip, newest first. Every entry is plain text so the set
+ * reads as one style. Give *all* entries a one-colour `logo`, or none.
  */
 export const trusted: TrustedOrg[] = [
 	{ name: "Bank Negara Indonesia" },
-	{
-		name: "eHealth.co.id",
-		logo: {
-			src: "/images/logos/ehealth.svg",
-			alt: "eHealth.co.id",
-			width: 250,
-			height: 61,
-		},
-	},
-	{ name: "Information Technology, ITS" },
-	{
-		name: "Paideia Educational Solutions",
-		logo: {
-			src: "/images/logos/paideia.png",
-			alt: "Paideia Educational Solutions",
-			width: 281,
-			height: 80,
-		},
-	},
+	{ name: "eHealth.co.id" },
+	{ name: "ITS" },
+	{ name: "Paideia Educational Solutions" },
 ];
 
 export const hero = {
 	status: {
 		en: "Open to volunteer software engineering projects",
-		id: "Terbuka untuk proyek volunteer di bidang software engineering",
+		id: "Terbuka untuk proyek sukarela di bidang software engineering",
 	} satisfies Localized,
 
 	headlineHtml: {
@@ -89,14 +70,14 @@ export const hero = {
 
 	stats: [
 		{
-			value: "3+",
+			value: "4+",
 			label: {
 				en: "years building software",
 				id: "tahun membangun software",
 			},
 		},
 		{
-			value: "5+",
+			value: "3+",
 			label: {
 				en: "projects shipped",
 				id: "proyek dirilis",
@@ -108,7 +89,10 @@ export const hero = {
 export const about = {
 	photo: {
 		src: "/images/about/martua.jpg",
-		alt: "Portrait of Martua Fernando",
+		alt: {
+			en: "Portrait of Martua Fernando Sibarani",
+			id: "Foto Martua Fernando Sibarani",
+		},
 		width: 640,
 		height: 800,
 	} satisfies SiteImage,
@@ -120,7 +104,7 @@ export const about = {
 
 	heading: {
 		en: "I keep systems simple as they grow.",
-		id: "Saya menjaga sistem tetap simpel seiring tumbuh.",
+		id: "Saya menjaga sistem tetap sederhana seiring pertumbuhannya.",
 	} satisfies Localized,
 
 	paragraphs: [
@@ -132,16 +116,24 @@ export const about = {
 			en: "Right now I'm building data pipelines at <strong>Bank Negara Indonesia</strong>. Before that, I shipped features on a <strong>FHIR/HL7</strong> medical-records platform at eHealth, and taught practicums in networking, operating systems, and data structures at ITS.",
 			id: "Saat ini saya membangun data pipeline di <strong>Bank Negara Indonesia</strong>. Sebelumnya, saya merilis fitur di platform rekam medis <strong>FHIR/HL7</strong> di eHealth, dan mengampu praktikum jaringan komputer, sistem operasi, serta struktur data di ITS.",
 		},
+		{
+			en: "I hold a B.Sc. in Information Technology from <strong>Institut Teknologi Sepuluh Nopember (ITS)</strong>.",
+			id: "Saya lulusan S1 Teknologi Informasi <strong>Institut Teknologi Sepuluh Nopember (ITS)</strong>.",
+		},
 	] satisfies Localized[],
 
-	stackLabel: { en: "My daily toolkit", id: "Perkakas harian saya" } satisfies Localized,
+	stackLabel: {
+		en: "My daily toolkit",
+		id: "Teknologi sehari-hari",
+	} satisfies Localized,
 	stack: [
 		"TypeScript",
 		"Python",
+		"Kotlin",
+		"Flutter",
 		"PostgreSQL",
-		"Oracle",
-		"React",
-		"Node.js",
+		"Odoo",
+		"Superset",
 		"Docker",
 	],
 

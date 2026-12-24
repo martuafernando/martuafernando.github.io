@@ -8,7 +8,7 @@ import {
 import type { RequestHandler } from "@builder.io/qwik-city";
 import { SiteFooter, SiteHeader } from "~/components/layout";
 import { useScrollEffects } from "~/hooks/useScrollEffects";
-import { type Lang, LangContext } from "~/i18n";
+import { type Lang, LangContext, t, ui } from "~/i18n";
 
 export const onGet: RequestHandler = async ({ cacheControl }) => {
 	cacheControl({
@@ -38,8 +38,11 @@ export default component$(() => {
 
 	return (
 		<>
+			<a class="skip-link" href="#top">
+				{t(ui.skipToContent, lang.value)}
+			</a>
 			<SiteHeader />
-			<main id="top">
+			<main id="top" tabIndex={-1}>
 				<Slot />
 			</main>
 			<SiteFooter />

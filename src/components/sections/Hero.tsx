@@ -32,11 +32,13 @@ export const Hero = component$(() => {
 						</a>
 						<a
 							class="btn btn-ghost"
-							href={profile.cv.href}
-							download={profile.cv.filename}
+							href={profile.cvUrl}
+							target="_blank"
+							rel="noopener noreferrer"
 						>
 							{t(ui.downloadCv, l)}
 							<DownloadIcon />
+							<span class="visually-hidden">{t(ui.opensInNewTab, l)}</span>
 						</a>
 						<a class="tlink" href="#contact">
 							{t(ui.orGetInTouch, l)}
@@ -48,7 +50,7 @@ export const Hero = component$(() => {
 					<p class="hero-proof">
 						<span class="k">{t(ui.now, l)}</span>
 						<span>
-							{t(current.title, l)} · {current.org}
+							{t(current.title, l)} · {t(current.org, l)}
 						</span>
 					</p>
 					<div class="hero-meta">
@@ -75,7 +77,7 @@ export const Hero = component$(() => {
 											{org.logo ? (
 												<img
 													src={org.logo.src}
-													alt={org.logo.alt}
+													alt={t(org.logo.alt, l)}
 													width={org.logo.width}
 													height={org.logo.height}
 													loading="lazy"

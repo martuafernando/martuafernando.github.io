@@ -44,7 +44,7 @@ export default component$(() => {
 					<aside class="sticky-meta">
 						<div class="meta-block">
 							<span class="eyebrow">{t(ui.policyAtAGlance, l)}</span>
-							<div style="display:flex;flex-direction:column;gap:1.1rem">
+							<div class="fact-list">
 								{doc.facts.map((f) => (
 									<div class="fact" key={t(f.label, "en")}>
 										<span class="k">{t(f.label, l)}</span>

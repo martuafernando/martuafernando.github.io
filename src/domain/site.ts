@@ -34,7 +34,7 @@ export interface TrustedOrg {
 /** A photo/media slot rendered as an <img>. */
 export interface SiteImage {
 	src: string;
-	alt: string;
+	alt: Localized;
 	width: number;
 	height: number;
 }
